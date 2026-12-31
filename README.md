@@ -4,6 +4,8 @@
 
 [Русский](README.ru.md) · [Downloads](https://github.com/Howerlock/DPA-Dynamic-Patch-Activator/releases) · [Engine support](docs/EXTERNAL_ENGINES.md) · [Trainer](trainer/README.md) · [Test results](docs/RESULTS.md)
 
+**Developer Alpha · Early results.** The author noticed an improvement in everyday Russian conversations with the trained RU bank. In a blinded comparison by one AI reviewer, the measured benefit was small and varied by engine. On NInfer the reviewer preferred RU in 7 of 200 pairs and base in 2. On the public llama.cpp adapter, base led 8 to 3. The rest were ties. This alpha lets developers test bank integration. It does not establish a general improvement in Russian.
+
 DPA lets a client select small files of learned vectors on a running Qwen4 server. A bank adds vectors at the model's per-layer embedding (PLE) step when a token and its recent context match a stored address. The original model weights stay unchanged.
 
 ```json
@@ -29,7 +31,7 @@ We loaded **Qwen4-35B-A3B Q8_0 on two 22 GiB RTX 2080 Ti GPUs**. The public test
 | NInfer · RU | 24 | 12 | 4 | 94 | 2 |
 | NInfer · EN | 20 | 8 | 3 | 97 | 0 |
 
-Each row covers 100 pairs. An AI reviewer assessed differing texts with the bank labels hidden. Identical texts count as ties. NInfer hit counts include MTP verification work. The public adapter finished **3 / 189 / 8** across both languages. This bank showed **no consistent quality gain**.
+Each row covers 100 pairs. An AI reviewer assessed differing texts with the bank labels hidden. Identical texts count as ties. NInfer hit counts include MTP verification work. The counts refer to this specific bank and prompt set.
 
 > Как передать мысль «Я не оставил записку» с помощью пассивной конструкции? Только ответ.
 

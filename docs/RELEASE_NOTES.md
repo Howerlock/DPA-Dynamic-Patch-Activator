@@ -13,6 +13,15 @@ or create a small working example locally. The archive includes the DPA
 runtime, native and Python adapters, sources and an optional trainer.
 No engine, weights, trained bank or training corpus is bundled.
 
+## What the author observed
+
+In everyday Russian conversations the author noticed an improvement with a
+trained RU bank. In a blinded review by one AI, RU won 7 of 200 pairs on
+NInfer and base won 2, with 191 ties. On the public llama.cpp adapter, RU
+won 3 and base won 8, with 189 ties. The benefit was small on NInfer and
+did not carry over consistently to llama.cpp. This is an early integration
+alpha. The evaluation bank is separate from the RU Smoke installation test.
+
 ## Verify and extract
 
 Use Bash 4.4+ on Linux x86-64 with glibc 2.36+, GCC 12 level libstdc++,
