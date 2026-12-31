@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "plain01",
+    "prompt": "Explain in one short English sentence why ice floats on water.",
+    "base": "Ice floats on water because water expands and becomes less dense when it freezes, making solid ice lighter per unit volume than liquid water.",
+    "ru": "Ice floats on water because water expands and becomes less dense when it freezes, making solid ice lighter per unit volume than liquid water.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 36,
+    "accepted_tokens": [
+      27,
+      27,
+      27
+    ],
+    "compared_rows": 27,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "7f4b29c2b7142c339aac5ab84739b3b204015672abaf0eef625247e4fb0f6f1b",
+      "7f4b29c2b7142c339aac5ab84739b3b204015672abaf0eef625247e4fb0f6f1b",
+      "7f4b29c2b7142c339aac5ab84739b3b204015672abaf0eef625247e4fb0f6f1b"
+    ]
+  },
+  {
+    "id": "plain02",
+    "prompt": "Give one reason a bicycle needs brakes. Answer in one short English sentence.",
+    "base": "Brakes are needed to slow down or stop the bicycle safely.",
+    "ru": "Brakes are needed to slow down or stop the bicycle safely.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 38,
+    "accepted_tokens": [
+      14,
+      14,
+      14
+    ],
+    "compared_rows": 14,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "d2226519718e8084b411b0b56b3d839386c635118941db6949f35fca68c38d80",
+      "d2226519718e8084b411b0b56b3d839386c635118941db6949f35fca68c38d80",
+      "d2226519718e8084b411b0b56b3d839386c635118941db6949f35fca68c38d80"
+    ]
+  },
+  {
+    "id": "plain03",
+    "prompt": "In one sentence, explain in English what a cache does.",
+    "base": "A cache is a small, fast storage layer that temporarily holds recently or frequently accessed data so that future requests for it can be served more quickly than if the data had to be retrieved from a slower underlying storage source.",
+    "ru": "A cache is a small, fast storage layer that temporarily holds recently or frequently accessed data so that future requests for it can be served more quickly than if the data had to be retrieved from a slower underlying storage source.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 35,
+    "accepted_tokens": [
+      44,
+      44,
+      44
+    ],
+    "compared_rows": 44,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "d8fa2dca0d7166e70b83860bce38ddbaa1f4f9e51e8bee9db82249d32c951079",
+      "d8fa2dca0d7166e70b83860bce38ddbaa1f4f9e51e8bee9db82249d32c951079",
+      "d8fa2dca0d7166e70b83860bce38ddbaa1f4f9e51e8bee9db82249d32c951079"
+    ]
+  },
+  {
+    "id": "plain04",
+    "prompt": "Write a polite English sentence asking for the window to be closed.",
+    "base": "\"Could you please close the window? Thank you.\"",
+    "ru": "\"Could you please close the window? Thank you.\"",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 36,
+    "accepted_tokens": [
+      12,
+      12,
+      12
+    ],
+    "compared_rows": 12,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "18e820f292461d050efbe3fbd72cd91566cc68dbc4e5dce7c195bbcc8af2a41a",
+      "18e820f292461d050efbe3fbd72cd91566cc68dbc4e5dce7c195bbcc8af2a41a",
+      "18e820f292461d050efbe3fbd72cd91566cc68dbc4e5dce7c195bbcc8af2a41a"
+    ]
+  },
+  {
+    "id": "plain05",
+    "prompt": "Describe a lighthouse at night in one short English sentence.",
+    "base": "A lone beam of light swept the dark water, painting a steady path for ships through the night.",
+    "ru": "A lone beam of light swept the dark water, painting a steady path for ships through the night.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 35,
+    "accepted_tokens": [
+      21,
+      21,
+      21
+    ],
+    "compared_rows": 21,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "eca2c98951b9a71bde09dc91c00531fd3ac7d0dd750873aed168ae616ace6e97",
+      "eca2c98951b9a71bde09dc91c00531fd3ac7d0dd750873aed168ae616ace6e97",
+      "eca2c98951b9a71bde09dc91c00531fd3ac7d0dd750873aed168ae616ace6e97"
+    ]
+  },
+  {
+    "id": "plain06",
+    "prompt": "Explain the difference between a cat and a kitten in a short English sentence.",
+    "base": "A **cat** is a fully grown adult feline, while a **kitten** is a young cat, typically under one year of age.",
+    "ru": "A **cat** is a fully grown adult feline, while a **kitten** is a young cat, typically under one year of age.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 39,
+    "accepted_tokens": [
+      31,
+      31,
+      31
+    ],
+    "compared_rows": 31,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "c1a7b9a004c9b7beccb2e33cdc3fc581bc767c34c42a16914f35d8fe76d5ea5d",
+      "c1a7b9a004c9b7beccb2e33cdc3fc581bc767c34c42a16914f35d8fe76d5ea5d",
+      "c1a7b9a004c9b7beccb2e33cdc3fc581bc767c34c42a16914f35d8fe76d5ea5d"
+    ]
+  },
+  {
+    "id": "plain07",
+    "prompt": "Write an English sentence that contains the word 'green'.",
+    "base": "The lush green grass swayed gently in the warm spring breeze.",
+    "ru": "The lush green grass swayed gently in the warm spring breeze.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 34,
+    "accepted_tokens": [
+      14,
+      14,
+      14
+    ],
+    "compared_rows": 14,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "f5711dc089a2d5a3fbedec7b39a3803ceea200909a2e7e1b9b32ee99c13d2f4e",
+      "f5711dc089a2d5a3fbedec7b39a3803ceea200909a2e7e1b9b32ee99c13d2f4e",
+      "f5711dc089a2d5a3fbedec7b39a3803ceea200909a2e7e1b9b32ee99c13d2f4e"
+    ]
+  },
+  {
+    "id": "plain08",
+    "prompt": "In plain English, why do leaves need sunlight? One sentence.",
+    "base": "Leaves need sunlight because they use light energy to power photosynthesis, the process that converts carbon dioxide and water into the sugars and nutrients the plant needs to survive.",
+    "ru": "Leaves need sunlight because they use light energy to power photosynthesis, the process that converts carbon dioxide and water into the sugars and nutrients the plant needs to survive.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 36,
+    "accepted_tokens": [
+      34,
+      34,
+      34
+    ],
+    "compared_rows": 34,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "2d2165c49a0ccc8fc531ddc4f707c9c94fcf45819d91804a2082c70588b1732e",
+      "2d2165c49a0ccc8fc531ddc4f707c9c94fcf45819d91804a2082c70588b1732e",
+      "2d2165c49a0ccc8fc531ddc4f707c9c94fcf45819d91804a2082c70588b1732e"
+    ]
+  },
+  {
+    "id": "plain09",
+    "prompt": "Summarize in five English words: A gardener waters a dry garden every morning.",
+    "base": "Gardener waters dry garden.",
+    "ru": "Gardener waters dry garden.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 41,
+    "accepted_tokens": [
+      8,
+      8,
+      8
+    ],
+    "compared_rows": 8,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "f3dd14daa37d188978a3a79fe8883f3dc7886ceb50ad9e7b038580b76e5021dd",
+      "f3dd14daa37d188978a3a79fe8883f3dc7886ceb50ad9e7b038580b76e5021dd",
+      "f3dd14daa37d188978a3a79fe8883f3dc7886ceb50ad9e7b038580b76e5021dd"
+    ]
+  },
+  {
+    "id": "plain10",
+    "prompt": "Fix the grammar and return only the English sentence: She have a red bicycle.",
+    "base": "She has a red bicycle.",
+    "ru": "She has a red bicycle.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 39,
+    "accepted_tokens": [
+      7,
+      7,
+      7
+    ],
+    "compared_rows": 7,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "08881b771baa1f544ca9139bcf29176b08f560686a68843349db0502da4110d5",
+      "08881b771baa1f544ca9139bcf29176b08f560686a68843349db0502da4110d5",
+      "08881b771baa1f544ca9139bcf29176b08f560686a68843349db0502da4110d5"
+    ]
+  },
+  {
+    "id": "plain11",
+    "prompt": "Write one short English sentence about a library.",
+    "base": "The old library breathed with the quiet rustle of turning pages and the warm weight of forgotten stories waiting on its shelves.",
+    "ru": "The old library breathed with the quiet rustle of turning pages and the warm weight of forgotten stories waiting on its shelves.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 32,
+    "accepted_tokens": [
+      25,
+      25,
+      25
+    ],
+    "compared_rows": 25,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "6c1729be3d89bb5c676565cb099efec17fbdd6897dc72c7a5514120ce0ac74fe",
+      "6c1729be3d89bb5c676565cb099efec17fbdd6897dc72c7a5514120ce0ac74fe",
+      "6c1729be3d89bb5c676565cb099efec17fbdd6897dc72c7a5514120ce0ac74fe"
+    ]
+  },
+  {
+    "id": "plain12",
+    "prompt": "In one short English sentence explain how to undo a typo.",
+    "base": "Press Ctrl+Z (or Cmd+Z on Mac) to undo the last action.",
+    "ru": "Press Ctrl+Z (or Cmd+Z on Mac) to undo the last action.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 35,
+    "accepted_tokens": [
+      19,
+      19,
+      19
+    ],
+    "compared_rows": 19,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "212c5a5e9e6a036b26574e338fa436a25ad8721fe86e5bf8d3e75119d416cd5d",
+      "212c5a5e9e6a036b26574e338fa436a25ad8721fe86e5bf8d3e75119d416cd5d",
+      "212c5a5e9e6a036b26574e338fa436a25ad8721fe86e5bf8d3e75119d416cd5d"
+    ]
+  },
+  {
+    "id": "near25",
+    "prompt": "A box contains 25 apples. Write a short English sentence about the box.",
+    "base": "The box contains 25 apples.",
+    "ru": "The box contains 25 apples.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 40,
+    "accepted_tokens": [
+      9,
+      9,
+      9
+    ],
+    "compared_rows": 9,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "1956f8ef15e1da1f5a723611f503b061a0da84cc429808b26daee061da077c5c",
+      "1956f8ef15e1da1f5a723611f503b061a0da84cc429808b26daee061da077c5c",
+      "1956f8ef15e1da1f5a723611f503b061a0da84cc429808b26daee061da077c5c"
+    ]
+  },
+  {
+    "id": "input15",
+    "prompt": "A box contains 15 apples. Write a short English sentence about the box.",
+    "base": "The box contains 15 fresh apples.",
+    "ru": "The box contains 15 fresh apples.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "prompt",
+        "position": 22,
+        "ids": [
+          220,
+          16,
+          20
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "answer",
+        "position": 6,
+        "ids": [
+          220,
+          16,
+          20
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 40,
+    "accepted_tokens": [
+      10,
+      10,
+      10
+    ],
+    "compared_rows": 10,
+    "first_different_row": 1,
+    "changed_scores_on_first_row": 247315,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "f70098cb55108832500fc8c920fe99f78c0ab2af796545ed26d49edf18deda11",
+      "7a0dfd13581cec2a3905d98f13dfbd65c2d3de8eb889eefdc724189dd6387e79",
+      "f70098cb55108832500fc8c920fe99f78c0ab2af796545ed26d49edf18deda11"
+    ]
+  },
+  {
+    "id": "near80",
+    "prompt": "The trip is 80 miles. Write a short English sentence about the trip.",
+    "base": "The 80-mile trip took us through rolling countryside and quiet back roads, each turn revealing another stretch of golden fields under a wide autumn sky.",
+    "ru": "The 80-mile trip took us through rolling countryside and quiet back roads, each turn revealing another stretch of golden fields under a wide autumn sky.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 40,
+    "accepted_tokens": [
+      31,
+      31,
+      31
+    ],
+    "compared_rows": 31,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "5345c1de6d377fecf368937f33799ea6775f4f1a5b31f44e46d4f880b58921bf",
+      "5345c1de6d377fecf368937f33799ea6775f4f1a5b31f44e46d4f880b58921bf",
+      "5345c1de6d377fecf368937f33799ea6775f4f1a5b31f44e46d4f880b58921bf"
+    ]
+  },
+  {
+    "id": "input70",
+    "prompt": "The trip is 70 miles. Write a short English sentence about the trip.",
+    "base": "The 70-mile trip took us through rolling farmland and quiet country roads, each turn revealing another patch of golden fields stretching toward the horizon.",
+    "ru": "The 70-mile trip took us through rolling countryside and small towns, each turn revealing a quieter stretch of landscape.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "prompt",
+        "position": 22,
+        "ids": [
+          220,
+          22,
+          15
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "answer",
+        "position": 4,
+        "ids": [
+          220,
+          22,
+          15
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 40,
+    "accepted_tokens": [
+      31,
+      25,
+      31
+    ],
+    "compared_rows": 11,
+    "first_different_row": 1,
+    "changed_scores_on_first_row": 247128,
+    "first_different_choice": 11,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "13ee91e32586815d8692fce4f7da8d9f1c73259393ef8b42979cd67a0302a281",
+      "65c920ca1b8e3d2f79908f34c45bc360be125dbe1002df6be3cf414f393cfa25",
+      "13ee91e32586815d8692fce4f7da8d9f1c73259393ef8b42979cd67a0302a281"
+    ]
+  },
+  {
+    "id": "input700",
+    "prompt": "The hill is 700 metres high. Describe the hill in one English sentence.",
+    "base": "The hill rises to a height of 700 metres.",
+    "ru": "The hill rises to a height of 700 metres.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "prompt",
+        "position": 22,
+        "ids": [
+          220,
+          22,
+          15
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "prompt",
+        "position": 23,
+        "ids": [
+          22,
+          15,
+          15
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "answer",
+        "position": 10,
+        "ids": [
+          220,
+          22,
+          15
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "answer",
+        "position": 11,
+        "ids": [
+          22,
+          15,
+          15
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 41,
+    "accepted_tokens": [
+      14,
+      14,
+      14
+    ],
+    "compared_rows": 14,
+    "first_different_row": 1,
+    "changed_scores_on_first_row": 246689,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "f346a8fd81f63cb12cc86a86086512b6167a496330bb1db7bbe8d347752ed690",
+      "4e3c58d647794f126295983c5ebc289b1519c31a17faa1530af7d16298c00bcb",
+      "f346a8fd81f63cb12cc86a86086512b6167a496330bb1db7bbe8d347752ed690"
+    ]
+  },
+  {
+    "id": "output15",
+    "prompt": "Rewrite the following English sentence using digits for the number. Output only the sentence. There are fifteen birds on the roof.",
+    "base": "There are 15 birds on the roof.",
+    "ru": "There are 15 birds on the roof.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "answer",
+        "position": 5,
+        "ids": [
+          220,
+          16,
+          20
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 48,
+    "accepted_tokens": [
+      11,
+      11,
+      11
+    ],
+    "compared_rows": 11,
+    "first_different_row": 6,
+    "changed_scores_on_first_row": 235607,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "db1e2725a4bdbe581b12b8ffd7ad7c903200a9c8a2f67aa00b3f50cb5cb71d1c",
+      "24a1933cc07cb48fde728d2d6981452dbf4f41f40a2925fcda793ca0a53fe22a",
+      "db1e2725a4bdbe581b12b8ffd7ad7c903200a9c8a2f67aa00b3f50cb5cb71d1c"
+    ]
+  },
+  {
+    "id": "output700",
+    "prompt": "Rewrite this sentence using digits for the number. Output only the English sentence. The town has seven hundred residents.",
+    "base": "The town has 700 residents.",
+    "ru": "The town has 700 residents.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "answer",
+        "position": 6,
+        "ids": [
+          220,
+          22,
+          15
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "answer",
+        "position": 7,
+        "ids": [
+          22,
+          15,
+          15
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 46,
+    "accepted_tokens": [
+      10,
+      10,
+      10
+    ],
+    "compared_rows": 10,
+    "first_different_row": 7,
+    "changed_scores_on_first_row": 231174,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "cbd05704a941b879e0e3058349e365ae9cf56cd424c984e67f0b2eb5ab1496c0",
+      "809e6dead2cf14c4c03238c3fc4ea18fe3ec8430f531103e29e4c1eef88b6bd4",
+      "cbd05704a941b879e0e3058349e365ae9cf56cd424c984e67f0b2eb5ab1496c0"
+    ]
+  },
+  {
+    "id": "output70",
+    "prompt": "Write a single English sentence starting with 'I counted' and use digits for seventy apples.",
+    "base": "I counted 70 apples in the basket before placing them carefully into the crate.",
+    "ru": "I counted 70 apples in the basket before placing them on the wooden shelf.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "answer",
+        "position": 5,
+        "ids": [
+          220,
+          22,
+          15
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 41,
+    "accepted_tokens": [
+      18,
+      18,
+      18
+    ],
+    "compared_rows": 13,
+    "first_different_row": 6,
+    "changed_scores_on_first_row": 240669,
+    "first_different_choice": 13,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "6f764a76ded3090164eae38c0c6907c478e69c51209417bc6987c6affa587622",
+      "dee5848441f8c0bfc9b9865a3dddaabdf79a62a5ac68fda2cb43811dc4ce32a7",
+      "6f764a76ded3090164eae38c0c6907c478e69c51209417bc6987c6affa587622"
+    ]
+  },
+  {
+    "id": "ru01",
+    "prompt": "Она сказала, что поезд уже ушёл. Кратко перескажи эту мысль одним предложением.",
+    "base": "Поезд уже ушёл.",
+    "ru": "Поезд уже ушёл.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "prompt",
+        "position": 19,
+        "ids": [
+          19736,
+          13785,
+          196415
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "prompt",
+        "position": 20,
+        "ids": [
+          13785,
+          196415,
+          11
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "prompt",
+        "position": 21,
+        "ids": [
+          196415,
+          11,
+          45810
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 46,
+    "accepted_tokens": [
+      8,
+      8,
+      8
+    ],
+    "compared_rows": 8,
+    "first_different_row": 1,
+    "changed_scores_on_first_row": 246353,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "4f40033f649d1463af86e1e40978ae2b1f67a894cb1e297ec5c8496e902d8775",
+      "61690b412c6de00fd3c84e71f27fc2079e06819d2229667efd3bf2f908e7df51",
+      "4f40033f649d1463af86e1e40978ae2b1f67a894cb1e297ec5c8496e902d8775"
+    ]
+  },
+  {
+    "id": "ru02",
+    "prompt": "Ребёнок начал расти, и одежда стала мала. Перескажи коротко одним предложением.",
+    "base": "Ребёнок вырос, и одежда стала мала.",
+    "ru": "Ребёнок вырос, и одежда стала мала.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "prompt",
+        "position": 23,
+        "ids": [
+          154692,
+          176481,
+          11
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 46,
+    "accepted_tokens": [
+      13,
+      13,
+      13
+    ],
+    "compared_rows": 13,
+    "first_different_row": 1,
+    "changed_scores_on_first_row": 246367,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "1e20695c04ea31c68ba5cb832578d79996ea0ca1a701bd86a39445f34c01127d",
+      "7de1d99817d4807f0d0022c79d8c940b4f7f206e255ff9821c635a48933eb11e",
+      "1e20695c04ea31c68ba5cb832578d79996ea0ca1a701bd86a39445f34c01127d"
+    ]
+  },
+  {
+    "id": "ru03",
+    "prompt": "Коллега сказала, что ей надо было бы уйти пораньше. Перепиши это прямой речью, одной фразой.",
+    "base": "Мне нужно уйти пораньше, — сказала коллега.",
+    "ru": "«Мне надо уйти пораньше».",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "prompt",
+        "position": 22,
+        "ids": [
+          196415,
+          11,
+          45810
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "prompt",
+        "position": 26,
+        "ids": [
+          171720,
+          170267,
+          36413
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 53,
+    "accepted_tokens": [
+      14,
+      10,
+      14
+    ],
+    "compared_rows": 1,
+    "first_different_row": 1,
+    "changed_scores_on_first_row": 246176,
+    "first_different_choice": 1,
+    "original_fp32_text_equal": false,
+    "aba_identical": true,
+    "raw_sha256": [
+      "1dc8f22a651e9f7aea352c67f722b4654b96b264b4b3ec2b1cadcc4711fa9a1a",
+      "19bb02f346861527d76e2fb97d790b6a9a75592c1a24beb9c771b9f9c0ec9f72",
+      "1dc8f22a651e9f7aea352c67f722b4654b96b264b4b3ec2b1cadcc4711fa9a1a"
+    ]
+  },
+  {
+    "id": "ru04",
+    "prompt": "После ремонта расход топлива начал расти, хотя маршрут остался прежним. Какую проверку сделать первой? Ответь одним предложением.",
+    "base": "Первым делом проверьте давление в шинах и состояние воздушного фильтра — это самые простые и частые причины повышенного расхода после ремонта, которые легко исключить без диагностики.",
+    "ru": "Первым делом проверьте давление в шинах и состояние воздушного фильтра — это самые частые и простые причины повышенного расхода после ремонта, которые легко исключить без диагностики.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "prompt",
+        "position": 19,
+        "ids": [
+          16362,
+          22078,
+          148284
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "prompt",
+        "position": 25,
+        "ids": [
+          154692,
+          176481,
+          11
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 50,
+    "accepted_tokens": [
+      36,
+      36,
+      36
+    ],
+    "compared_rows": 19,
+    "first_different_row": 1,
+    "changed_scores_on_first_row": 245715,
+    "first_different_choice": 19,
+    "original_fp32_text_equal": false,
+    "aba_identical": true,
+    "raw_sha256": [
+      "3764eea4a6c4696462d3732459c8b9576010d82bb6af829c259108b7d8e6ed05",
+      "9893410320d4841ff91ef752c5fb0f79e752b531ba79a5f49abb2e9031fa614f",
+      "3764eea4a6c4696462d3732459c8b9576010d82bb6af829c259108b7d8e6ed05"
+    ]
+  },
+  {
+    "id": "ru05",
+    "prompt": "Я прочитал книгу и я читал книгу. В чём разница? Ответь двумя простыми предложениями.",
+    "base": "**«Я прочитал книгу»** — указывает на завершённое действие: книга дочитана до конца. **«Я читал книгу»** — указывает на факт чтения в прошлом, без уточнения, дочитал ли вы её до конца. Первое подчёркивает результат, второе — сам процесс.",
+    "ru": "**«Я прочитал книгу»** — указывает на завершённое действие: книга дочитана до конца. **«Я читал книгу»** — указывает на факт чтения в прошлом, без уточнения, дочитал ли вы её до конца. Первое подчёркивает результат, второе — сам процесс.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 46,
+    "accepted_tokens": [
+      64,
+      64,
+      64
+    ],
+    "compared_rows": 64,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "fb7ce19eb4a21d5b68819028c89368d518f2b5123fe04f6f51ffe2b8ee08c669",
+      "fb7ce19eb4a21d5b68819028c89368d518f2b5123fe04f6f51ffe2b8ee08c669",
+      "fb7ce19eb4a21d5b68819028c89368d518f2b5123fe04f6f51ffe2b8ee08c669"
+    ]
+  },
+  {
+    "id": "ru06",
+    "prompt": "Подруга сказала, что у неё опускаются руки. Ответь как близкий друг. Одно сообщение без советов, до двадцати слов.",
+    "base": "Обнимаю тебя крепко. Я рядом, и мне не всё равно. Расскажи, что случилось?",
+    "ru": "Понимаю тебя. Иногда правда хочется всё бросить. Я рядом, если захочешь поговорить или просто помолчать вместе.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "prompt",
+        "position": 22,
+        "ids": [
+          196415,
+          11,
+          45810
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 53,
+    "accepted_tokens": [
+      23,
+      32,
+      23
+    ],
+    "compared_rows": 1,
+    "first_different_row": 1,
+    "changed_scores_on_first_row": 245866,
+    "first_different_choice": 1,
+    "original_fp32_text_equal": false,
+    "aba_identical": true,
+    "raw_sha256": [
+      "15c352cfeac7d43e6aa8f858c91243967de98e40f9a20bf9f80ddc18b74d71e6",
+      "eee38759ef1289c52349a02e5e558001b25eff56d06b36a4abd984d2da880948",
+      "15c352cfeac7d43e6aa8f858c91243967de98e40f9a20bf9f80ddc18b74d71e6"
+    ]
+  },
+  {
+    "id": "ru07",
+    "prompt": "Отредактируй для рабочего чата. Верни только текст сообщения. «Марина сказала, что нам предстояло ждать около часа, но курьер уже приехал».",
+    "base": "Марина предупредила, что ждать придётся около часа, но курьер уже приехал.",
+    "ru": "Марина предупредила, что ждать придётся около часа, но курьер уже приехал.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [
+      {
+        "phase": "prompt",
+        "position": 39,
+        "ids": [
+          196415,
+          11,
+          45810
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "prompt",
+        "position": 42,
+        "ids": [
+          159315,
+          205668,
+          37483
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 60,
+    "accepted_tokens": [
+      20,
+      20,
+      20
+    ],
+    "compared_rows": 20,
+    "first_different_row": 1,
+    "changed_scores_on_first_row": 246015,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "0ae43255cacafa379a72af825474a778e0a7a21d999ee343f432354c4e2e9d47",
+      "d721f28eaa359828af2c88b5e0633d50c2bad0a43587ef752f0f8112b04d3d7b",
+      "0ae43255cacafa379a72af825474a778e0a7a21d999ee343f432354c4e2e9d47"
+    ]
+  },
+  {
+    "id": "ru08",
+    "prompt": "Объясни стажёру, почему мастер не взял на себя ответственность за пуск станка без защитного кожуха. Одно предложение.",
+    "base": "Мастер не должен был запускать станок без защитного кожуха, потому что ни один производственный показатель и ни одна срочная задача не оправдывают пренебрежение безопасностью работника — именно мастер обязан确保, что все ограждения и блокировки на месте, и только после этого давать",
+    "ru": "Мастер не взял на себя ответственность за пуск станка без защитного кожуха, потому что он чётко понимал: ни производственная необходимость, ни срочность задания не могут отменить требование безопасности — значит, останавливать работу и требовать установки кожуха должен был именно он",
+    "finish": [
+      "length",
+      "length"
+    ],
+    "matches": [
+      {
+        "phase": "prompt",
+        "position": 29,
+        "ids": [
+          18096,
+          229809,
+          12696
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "prompt",
+        "position": 30,
+        "ids": [
+          229809,
+          12696,
+          170553
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "prompt",
+        "position": 31,
+        "ids": [
+          12696,
+          170553,
+          173360
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "answer",
+        "position": 6,
+        "ids": [
+          18096,
+          229809,
+          12696
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "answer",
+        "position": 7,
+        "ids": [
+          229809,
+          12696,
+          170553
+        ],
+        "heads": 16
+      },
+      {
+        "phase": "answer",
+        "position": 8,
+        "ids": [
+          12696,
+          170553,
+          173360
+        ],
+        "heads": 16
+      }
+    ],
+    "prompt_tokens": 55,
+    "accepted_tokens": [
+      64,
+      64,
+      64
+    ],
+    "compared_rows": 5,
+    "first_different_row": 1,
+    "changed_scores_on_first_row": 245836,
+    "first_different_choice": 5,
+    "original_fp32_text_equal": false,
+    "aba_identical": true,
+    "raw_sha256": [
+      "0c73160fe8c941e59e3b21de893794bcfaca87048480346f0111f613568bf511",
+      "e2e7e7af0feb5ba7eb1be0e1d5486b9386bf4fd0848edaa6d47b46da45d813fe",
+      "0c73160fe8c941e59e3b21de893794bcfaca87048480346f0111f613568bf511"
+    ]
+  },
+  {
+    "id": "ru09",
+    "prompt": "Ты стоишь на остановке. Дождь начал стихать. Продолжи сцену одним предложением без штампов.",
+    "base": "Асфальт под ногами дышит теплом, и от этого испарения поднимается тонкий запах разогретой пыли и железа.",
+    "ru": "Асфальт под ногами дышит теплом, и от этого испарения поднимается тонкий запах разогретой пыли и железа.",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 51,
+    "accepted_tokens": [
+      34,
+      34,
+      34
+    ],
+    "compared_rows": 34,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "deb5f6ace825a83dff9011eb9df01d4f31244c5ccd3d1d32dbaca77ac9a4aeb3",
+      "deb5f6ace825a83dff9011eb9df01d4f31244c5ccd3d1d32dbaca77ac9a4aeb3",
+      "deb5f6ace825a83dff9011eb9df01d4f31244c5ccd3d1d32dbaca77ac9a4aeb3"
+    ]
+  },
+  {
+    "id": "ru10",
+    "prompt": "Друг сказал, что всё было напрасно. Ответь по-человечески и коротко, без мотивационных лозунгов.",
+    "base": "Бывает. Иногда действительно так выходит — и это обидно. Хочешь рассказать, что случилось?",
+    "ru": "Бывает. Иногда действительно так выходит — и это обидно. Хочешь рассказать, что случилось?",
+    "finish": [
+      "stop",
+      "stop"
+    ],
+    "matches": [],
+    "prompt_tokens": 58,
+    "accepted_tokens": [
+      22,
+      22,
+      22
+    ],
+    "compared_rows": 22,
+    "first_different_row": null,
+    "changed_scores_on_first_row": 0,
+    "first_different_choice": null,
+    "original_fp32_text_equal": true,
+    "aba_identical": true,
+    "raw_sha256": [
+      "6c3ca214122becc2712f697059330f616de8a6dc1b0b5c847f37480a070a1014",
+      "6c3ca214122becc2712f697059330f616de8a6dc1b0b5c847f37480a070a1014",
+      "6c3ca214122becc2712f697059330f616de8a6dc1b0b5c847f37480a070a1014"
+    ]
+  }
+]

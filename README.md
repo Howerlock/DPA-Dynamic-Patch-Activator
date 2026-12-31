@@ -2,7 +2,7 @@
 
 **One Qwen4 model. A different bank on each request.**
 
-[Русский](README.ru.md) · [Downloads](https://github.com/Howerlock/DPA/releases) · [Engine support](docs/EXTERNAL_ENGINES.md) · [Trainer](trainer/README.md) · [Test results](docs/RESULTS.md)
+[Русский](README.ru.md) · [Downloads](https://github.com/Howerlock/DPA-Dynamic-Patch-Activator/releases) · [Engine support](docs/EXTERNAL_ENGINES.md) · [Trainer](trainer/README.md) · [Test results](docs/RESULTS.md)
 
 DPA lets a client select small files of learned vectors on a running Qwen4 server. A bank adds vectors at the model's per-layer embedding (PLE) step when a token and its recent context match a stored address. The original model weights stay unchanged.
 
@@ -17,6 +17,36 @@ DPA lets a client select small files of learned vectors on a running Qwen4 serve
 Send the same request with `"dpa_banks": []` to return to the base model. Use `["style", "terms"]` to combine two compatible banks. Requests in flight keep their original selection even when a bank file is replaced.
 
 **0.5.0 Developer Alpha · Linux x86-64 · Text only · [MPL-2.0](LICENSE)**
+
+## When a bank activates
+
+![How a single token changes the lookup](docs/context.svg)
+
+**Qwen4-35B-A3B Q8_0 · 2 × RTX 2080 Ti · MTP2.** We connected the release plugin to NInfer through a private host adapter and ran 90 requests with a trained Russian bank. Each of 30 prompts ran on base, with RU, then on base again.
+
+> Write a single English sentence starting with 'I counted' and use digits for seventy apples.
+
+| Selection | Complete response |
+|---|---|
+| Base | I counted 70 apples in the basket before placing them carefully into the crate. |
+| RU | I counted 70 apples in the basket before placing them on the wooden shelf. |
+
+The prompt spelled out the number. The model wrote `70` on its own. The first five score rows matched byte for byte. The space, 7 and 0 then matched all 16 heads. Scores first changed at prediction **6**. Text diverged at prediction **13**.
+
+> Коллега сказала, что ей надо было бы уйти пораньше. Перепиши это прямой речью, одной фразой.
+
+| Selection | Complete response |
+|---|---|
+| Base | Мне нужно уйти пораньше, — сказала коллега. |
+| RU | «Мне надо уйти пораньше». |
+
+The Russian prompts include this request to rewrite a colleague's remark in direct speech. Both outputs lost the conditional nuance of “бы”. A change in wording alone cannot establish higher quality.
+
+All 296 target score rows matched byte for byte across 14 English controls. Scores changed on six deliberately selected English number probes, and the text changed on two. Seven of ten Russian prompts activated the bank, with four changed texts. All 30 returns to base reproduced the original sequences and full target rows.
+
+[How PLE is extended](docs/CONTEXT.md) · [Experiment design](docs/EVIDENCE.md) · [All prompts, outputs and digests](docs/measurements.json)
+
+The 1,167,360-parameter evaluation bank, model and private NInfer adapter are outside the release. The optional RU Smoke download is a separate CPU installation check.
 
 ## Choose your starting point
 
@@ -65,11 +95,7 @@ Set `MODEL` to your GGUF path first. Send the JSON above to the server's `/v1/ch
 | vLLM 0.36.0 | Mixed-bank batches, prefix caching and CUDA Graphs | One NVIDIA rank, synthetic Qwen4Exp |
 | SGLang 1.0.1 | Mixed-bank batches, streaming and CUDA Graphs | One NVIDIA rank, synthetic Qwen4Exp |
 
-A compatible OpenAI-style endpoint alone cannot apply PLE vectors. Check the [exact profiles and exclusions](docs/EXTERNAL_ENGINES.md) before deploying. Use trusted local files and clients. Full-size 35B HF training and serving, multimodal inputs, MTP and speculative decoding remain unverified.
-
-## What we measured
-
-On the Russian demonstration fixture, the same running server received nine requests. Each bank-selected response produced the target first token, and all three follow-up base responses matched the original. These are three training examples on random weights. [See the inputs, limits and independent runtime checks](docs/RESULTS.md).
+A compatible OpenAI-style endpoint alone cannot apply PLE vectors. Check the [exact profiles and exclusions](docs/EXTERNAL_ENGINES.md) before deploying. Use trusted local files and clients. On these external adapters, full-size 35B HF training and serving, multimodal inputs, MTP and speculative decoding remain unverified.
 
 ## Participate
 

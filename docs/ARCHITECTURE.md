@@ -1,5 +1,7 @@
 # How DPA selects a bank
 
+[Visual guide](CONTEXT.md) · [По-русски](CONTEXT.ru.md) · [Full-model measurements](EVIDENCE.md)
+
 A bank is a sparse table of vectors in a file. For the Qwen4 profile in this alpha, the address includes a head, a token and up to two previous tokens. The loader checks model, tokenizer, PLE layout and content identity before use.
 
 ```mermaid

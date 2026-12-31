@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ru08",
+    "prompt": "Объясни стажёру, почему мастер не взял на себя ответственность за пуск станка без защитного кожуха. Одно предложение.",
+    "base": "Мастер не должен был запускать станок без защитного кожуха, потому что ни один производственный показатель и ни одна срочная задача не оправдывают пренебрежение безопасностью работника — именно мастер обязан确保, что все ограждения и блокировки на месте, и только после этого давать добро на пуск.",
+    "ru": "Мастер не взял на себя ответственность за пуск станка без защитного кожуха, потому что он чётко понимал: ни производственная необходимость, ни срочность задания не могут отменить требование безопасности — значит, останавливать работу и требовать установки кожуха должен был именно он как ответственный за участок, а не перекладывать решение и последствия на рабочего.",
+    "base_again": "Мастер не должен был запускать станок без защитного кожуха, потому что ни один производственный показатель и ни одна срочная задача не оправдывают пренебрежение безопасностью работника — именно мастер обязан确保, что все ограждения и блокировки на месте, и только после этого давать добро на пуск."
+  },
+  {
+    "id": "enLong",
+    "prompt": "In one paragraph of at most 60 words, describe how the morning light changes on a quiet street with 15 empty shops. Write in English.",
+    "base": "The first amber edge of dawn creeps across rooftops, slipping through shop windows one by one—fifteen glass facades catching fire in sequence. Shadows retreat down the center of the street. Light pools on empty thresholds, illuminating dust and stillness before the day stirs.",
+    "ru": "The first amber glow creeps across shuttered fronts, one by one. Fifteen sets of closed glass catch and scatter the dawn—some flaring gold, others dull and grey. Shadows retreat down empty pavement. A stray cat crosses the light. The street belongs to no one yet, waiting for footsteps that won't come until afternoon.",
+    "base_again": "The first amber edge of dawn creeps across rooftops, slipping through shop windows one by one—fifteen glass facades catching fire in sequence. Shadows retreat down the center of the street. Light pools on empty thresholds, illuminating dust and stillness before the day stirs."
+  },
+  {
+    "id": "ruLong",
+    "prompt": "Подруга сказала, что у неё опускаются руки. Курсы закончились, а работу найти не получается уже третий месяц. Ответь ей как близкий друг. Напиши три предложения без советов и обесценивания.",
+    "base": "Понимаю, как это выматывает — когда ты столько вложила сил и не видишь отдачи. Три месяца поиска — это правда непросто, и твоя усталость абсолютно нормальна. Я рядом, и мне не нужно, чтобы ты держалась ради меня — можно просто честно говорить, что хреново.",
+    "ru": "Понимаю, как это выматывает — когда ты столько вложила сил и всё ещё ждёшь отклика. Три месяца — это правда непросто, и твоё раздражение или усталость абсолютно нормальны. Я рядом, и мне не нужно, чтобы ты «держалась» — можно просто поворчать вслух, если хочется.",
+    "base_again": "Понимаю, как это выматывает — когда ты столько вложила сил и не видишь отдачи. Три месяца поиска — это правда непросто, и твоя усталость абсолютно нормальна. Я рядом, и мне не нужно, чтобы ты держалась ради меня — можно просто честно говорить, что хреново."
+  }
+]

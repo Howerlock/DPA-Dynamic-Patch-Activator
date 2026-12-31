@@ -4,6 +4,10 @@
 
 These are integration tests. No general language score, speedup or universal engine compatibility is claimed.
 
+## Full-size language experiment
+
+[Qwen4 35B, two GPUs, 30 base → RU → base comparisons](EVIDENCE.md) used the RC2 plugin with a private NInfer adapter. This study is separate from the tests of the public host integrations below.
+
 ## Release checks
 
 | Test | Observation |
