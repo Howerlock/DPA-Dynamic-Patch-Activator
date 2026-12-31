@@ -1,0 +1,28 @@
+{
+  "0.36.0": {
+    "compilation/breakable_cudagraph.py": "5878b6b672ef7da0b6d59fe3c8e6671e629fbc6a2812d3d986ba7951dab4833c",
+    "config/compilation.py": "e4df0e7a0182fcef7c4713f722b652e4efb9f00e26389cd4033c81599f661c09",
+    "entrypoints/launchers/app.py": "edb09bc78527440a037fd077b11e98971c7376a9380afe7e918c8c0d1ad88ec2",
+    "entrypoints/openai/chat_completion/api_router.py": "60bf36cdcf1757651253232fa607ed51622196578cac99617d21d3856ae5e727",
+    "entrypoints/openai/chat_completion/protocol.py": "55167d156f6f9e3145e0c9466245c56c8eef1d099ba583d50960563eb878a3e0",
+    "entrypoints/openai/chat_completion/serving.py": "5c0fb57c4feaa15f7163b28b17438acd044ef0c2208624bb44978f507a1ba96b",
+    "entrypoints/openai/completion/api_router.py": "37cea97db590cb08084aab7d8d4e652bef2f78375c841254cbdff087e12295d6",
+    "entrypoints/openai/completion/protocol.py": "1cd4f013eba0d309b24f1491a8c2c1041f652a03d8784361bfb8efc31ee564c1",
+    "entrypoints/openai/completion/serving.py": "5d90f11587c4d520ffbcc8adc1acc1745dbaa6c7ef85b5d11dc46fed75430673",
+    "entrypoints/openai/responses/api_router.py": "a433211a32d0bdf19fc84498abf1fc138c7445cee86385802bec020590e89b09",
+    "entrypoints/openai/responses/protocol.py": "6afd0b07fc16174d1be397927f76e731ad80a215097392d094bb485c5c0a573a",
+    "entrypoints/openai/responses/serving.py": "57a13b3e187c064d655a7a015b703c5f5e8b4e05c9b9e143a8bc0c085ca3efd0",
+    "models/qwen4_exp/nvidia/model.py": "0696300d1293c54bd8842e6a49577c30ddc3370fba0d3082c670c08f75853353",
+    "models/qwen4_exp/nvidia/model_state.py": "0a0400d7aa519ba55d146bf00bcfa3aa22f54383a38280948df30608020dbc2a",
+    "models/qwen4_exp/nvidia/ngram_embedding.py": "6360378fd24f19676b0b1cd8d0216b5843e85527de6a71e70a27bcebe679725f",
+    "models/qwen4_exp/nvidia/ple_layer.py": "b344ea19def91955d54e43df517b605f39d5029ffb7332c43e8676699ee49bbd",
+    "plugins/__init__.py": "5890fb6446571cfb2d70247c992a4d36e897ec393638928c7d18a5beb6b59e29",
+    "sampling_params.py": "4b4fcaf65d016e76b87b7faaf026c8df42e346bf5edfa099d758fe230c946eea",
+    "v1/core/kv_cache_utils.py": "9b2b1974bb8bd8b34b522e5a29b20d10e1d49110c12e105c3d107980e2f02d38",
+    "v1/core/sched/output.py": "966fffa7300ca79ff7ad6533a33a059a1fd44e4a48921297e7e5b54daa2b1b76",
+    "v1/request.py": "d4d76f8fe04452018bf74995ddf9d48e9b0ad2d9ed9793b86604c014e812e8ff",
+    "v1/worker/gpu/cudagraph_utils.py": "8145668c536a259f2613b40e0511ea4442cff1a6f4b3ff69a49a29bb508d0835",
+    "v1/worker/gpu/input_batch.py": "23ab89182ab320fd27df9ea1c510ca39f8fb42f00fa59a9157898babd082369c",
+    "v1/worker/gpu/model_runner.py": "bcb66d547d0fa58497fc430c3df484de9ebff3e04f0b999d43ee5eb8571bbf51"
+  }
+}

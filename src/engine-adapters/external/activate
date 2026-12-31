@@ -1,0 +1,58 @@
+# SPDX-FileCopyrightText: 2026 SEKAI | EVA Engineering contributors
+# SPDX-License-Identifier: MPL-2.0
+# Bash 4.4+. Source in this shell only. No PATH changes or exported functions.
+if [[ -z ${BASH_VERSION:-} || ${BASH_SOURCE[0]} == "$0" ]]; then
+    echo "Use: source ./activate llama-server --bank FILE.dpa" >&2
+    return 2 2>/dev/null || exit 2
+fi
+if [[ $- == *a* ]] || shopt -oq posix; then
+    echo "Use a Bash shell without allexport or POSIX mode." >&2
+    return 2
+fi
+if type -t dpa-off >/dev/null || type -t __sekai_dpa_enable >/dev/null ||
+   declare -p __sekai_dpa_cmd &>/dev/null || declare -p __sekai_dpa_name &>/dev/null; then
+    echo "DPA is already enabled or shell names are occupied. Use a clean shell." >&2
+    return 2
+fi
+__sekai_dpa_enable() {
+    local name root
+    local -a prepared=()
+    name=${1:-}
+    name=${name##*/}
+    case "$name" in
+        llama-server|llama-cli|python|python3|vllm|sglang|transformers|torchrun) ;;
+        *) echo "Use source ./activate llama-server --bank FILE.dpa or ./dpa link for other commands." >&2; return 2 ;;
+    esac
+    case "$(type -t "$name" || true)" in
+        file|'') ;;
+        *) echo "DPA cannot replace a shell alias, function or builtin." >&2; return 2 ;;
+    esac
+    root=$(dirname "$(realpath "${BASH_SOURCE[0]}")") || return 2
+    mapfile -d '' -t prepared < <("$root/dpa" link --shell-argv "$@") || return 2
+    (( ${#prepared[@]} >= 8 )) && [[ -z ${prepared[-1]} && ${prepared[0]} == "$root/dpa" &&
+        ${prepared[1]} == attach && ${prepared[-2]##*/} == "$name" ]] || return 2
+    unset 'prepared[-1]'
+    declare -g -a __sekai_dpa_cmd=("${prepared[@]}")
+    declare -g __sekai_dpa_name="$name"
+    case "$name" in
+        llama-server) function llama-server { "${__sekai_dpa_cmd[@]}" "$@"; } ;;
+        llama-cli)    function llama-cli    { "${__sekai_dpa_cmd[@]}" "$@"; } ;;
+        python)       function python       { "${__sekai_dpa_cmd[@]}" "$@"; } ;;
+        python3)      function python3      { "${__sekai_dpa_cmd[@]}" "$@"; } ;;
+        vllm)         function vllm         { "${__sekai_dpa_cmd[@]}" "$@"; } ;;
+        sglang)       function sglang       { "${__sekai_dpa_cmd[@]}" "$@"; } ;;
+        torchrun)     function torchrun     { "${__sekai_dpa_cmd[@]}" "$@"; } ;;
+        transformers) function transformers { "${__sekai_dpa_cmd[@]}" "$@"; } ;;
+    esac
+    function dpa-off {
+        unset -f -- "$__sekai_dpa_name" dpa-off
+        unset __sekai_dpa_name __sekai_dpa_cmd
+    }
+    printf 'DPA enabled for %s in this shell only. Use dpa-off to restore the command.\n' "$name" >&2
+}
+if __sekai_dpa_enable "$@"; then
+    unset -f __sekai_dpa_enable
+else
+    unset -f __sekai_dpa_enable
+    return 2
+fi

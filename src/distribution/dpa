@@ -1,0 +1,65 @@
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 SEKAI | EVA Engineering contributors
+# SPDX-License-Identifier: MPL-2.0
+set -euo pipefail
+root=$(dirname "$(realpath "$0")")
+export DPA_LIB="$root/lib/libdpa_plugin.so.1"
+export DPA_GGUF_PROFILE=cpu
+unset DPA_SELECTED_CUDA
+uuid_re='^GPU-[[:xdigit:]]{8}-[[:xdigit:]]{4}-[[:xdigit:]]{4}-[[:xdigit:]]{4}-[[:xdigit:]]{12}$'
+case "${1:-}" in
+  cuda-pair)
+    pair=${2:-}
+    first=${pair%%,*}
+    second=${pair#*,}
+    if [[ ! $first =~ $uuid_re || ! $second =~ $uuid_re || ${first,,} == "${second,,}" ]]; then
+        echo 'DPA: expected two distinct full GPU UUIDs, separated by one comma' >&2
+        exit 2
+    fi
+    shift 2
+    case "${1:-}" in
+      check|bench|run|session) ;;
+      *) echo 'DPA: cuda-pair supports GGUF check, bench, run or session' >&2; exit 2 ;;
+    esac
+    [[ -f ${2:-} && ! -v DPA_DENSE_LAYERS ]] || { echo 'DPA: cuda-pair needs a GGUF file and no DPA_DENSE_LAYERS' >&2; exit 2; }
+    [[ -f "$root/lib/cuda/libdpa_llama.so" ]] || { echo 'DPA: CUDA GGUF components missing' >&2; exit 2; }
+    export CUDA_VISIBLE_DEVICES="$pair" DPA_GGUF_PROFILE=cuda-pair ;;
+  cuda|cuda-dense)
+    if [[ ! ${2:-} =~ $uuid_re ]]; then
+        echo 'DPA: select one full GPU UUID (nvidia-smi -L)' >&2
+        exit 2
+    fi
+    mode=$1
+    export CUDA_VISIBLE_DEVICES="$2" DPA_SELECTED_CUDA=1
+    shift 2
+    case "${1:-}" in
+      self-test) [[ $mode == cuda && $# == 1 ]] || exit 2 ;;
+      train|check|bench|session|run)
+        if [[ -d ${2:-} ]]; then
+            [[ $mode == cuda && $1 != check && $1 != bench ]] || exit 2
+            if [[ $1 != session ]]; then set -- "$@" --device cuda; fi
+        else
+            [[ $1 != train ]] || { echo 'DPA: train needs an HF directory' >&2; exit 2; }
+            [[ -f "$root/lib/cuda/libdpa_llama.so" ]] || { echo 'DPA: CUDA GGUF components missing' >&2; exit 2; }
+            export DPA_GGUF_PROFILE=cuda-ple
+            if [[ $mode == cuda-dense ]]; then export DPA_GGUF_PROFILE=cuda-dense; fi
+        fi ;;
+      *) echo 'DPA: expected self-test, train, check, bench, session or run' >&2; exit 2 ;;
+    esac ;;
+esac
+case "${1:-}" in
+  run|inspect|check|bench|doctor|session|verify) export LD_LIBRARY_PATH="$root/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" ;;
+esac
+if [[ $DPA_GGUF_PROFILE != cpu ]]; then
+    export LD_LIBRARY_PATH="$root/lib/cuda:$LD_LIBRARY_PATH"
+fi
+# Only the optional HF commands and saved-profile front end need the trainer.
+trainer="${XDG_DATA_HOME:-${HOME:-/nonexistent}/.local/share}/dpa/hf-alpha-050/bin/python"
+if [[ -z ${DPA_PYTHON:-} && $trainer == /* && -x $trainer ]]; then
+    case "${1:-}" in
+      ask|chat|connect|train|hf|serving|doctor) export DPA_PYTHON="$trainer" ;;
+      demo) if [[ ${2:-} == --trainer || ${2:-} == --example || ${2:-} == --example=* ]]; then export DPA_PYTHON="$trainer"; fi ;;
+      run|inspect|verify|session) if [[ -d ${2:-} ]]; then export DPA_PYTHON="$trainer"; fi ;;
+    esac
+fi
+exec "${DPA_PYTHON:-python3}" -I -B "$root/src/distribution/main.py" "$@"

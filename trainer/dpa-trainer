@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 SEKAI | EVA Engineering contributors
+# SPDX-License-Identifier: MPL-2.0
+set -euo pipefail
+base=$(dirname "$(realpath "$0")")
+py=${DPA_PYTHON:-python3}
+env_py=${XDG_DATA_HOME:-"$HOME/.local/share"}/dpa/hf-alpha-050/bin/python
+if [[ -z ${DPA_PYTHON:-} && -x "$env_py" && ${1:-} != setup ]]; then
+    py="$env_py"
+fi
+exec "$py" -I -B "$base/trainer/cli.py" "$@"

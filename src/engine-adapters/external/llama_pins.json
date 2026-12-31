@@ -1,0 +1,44 @@
+{
+  "b13368-cuda-13.5-x64": {
+    "libggml-base.so.1": "45676d5aaec55d06d910f24aa29247b79eefa06a2ca349fc775363db3e619f4d",
+    "libggml-cuda.so": "dc61881a73b446e6389d19fb2422dcb1c3cbfdfab4a0829288c30215cab66df5",
+    "libggml.so.1": "9793733fafb658222f073e551128f2f5b5862070f063fcb401f4c2e5421cf108",
+    "libllama-cli-impl.so": "8f6de37ac1a53fe152ba42e0cd98253e0990e12c1085686bde2a534a8e67ba15",
+    "libllama-common.so.1": "aab725c127111933041750d752fd2748de1e01a2f5387d2e33393881d4d7281c",
+    "libllama-server-impl.so": "a446e10c52c4a02f56854ae8d7cf942aeacf178147cbb391f9c611a27038d0d1",
+    "libllama.so.1": "4a4af42317bf9012e9eb75fd9702ef4e3009d73d673f1a500aaf30b3a3bd8aae",
+    "llama-cli": "f8ff1a440e49771e3f6457a746e5a1428ab8d879bd8b922acc8e0425f41ed818",
+    "llama-server": "271621eccffd1f5077b579eec0999b26cf3e737c03ca9aae07f010aa5385f8e1"
+  },
+  "b13368-x64": {
+    "libggml-base.so.1": "7fa0705384a118153ba04a9d8a4c46dc340b3acf18a562fa846df1e0853c2157",
+    "libggml.so.1": "cfe565e41d23150d9ca766e40f915d1d6e0d8c45bce154ca53a2028dd39c8583",
+    "libllama-cli-impl.so": "3f495bcffb87ea9fa36bcdc9952a980a42c3ebf88e6131109595a342ee955956",
+    "libllama-common.so.1": "fcd41f3e8ee487af654396bb28123ebb09bb2e3724187b12510f2eb995ad0ab4",
+    "libllama-server-impl.so": "84da8ebaaa8967e452366da89032c6b95b60a2d5c9fa85bf184119fb17f0609a",
+    "libllama.so.1": "464b1b49f8748b8408ac7500cce82712629c05467082b50f0c5fce991db1f33c",
+    "llama-cli": "1d59f6415eb55a4ac3a6b5fa6686bffa415e5f53baa769371f2c8271e5c2bd2a",
+    "llama-server": "83e9fb9dc312deff07f9fc13b8d1d1bba6c0f4831e0120f48ce020832ab2b006"
+  },
+  "b13815-cuda-13.5-x64": {
+    "libggml-base.so.1": "a4b9fe72f297120ce63e2d63542eb9faf2e6a9547b2c706fea02da890a5773ee",
+    "libggml-cuda.so": "4de69892cf9e8f2a1585a9c0ca0766572ff553053beadf92c975727633ed684c",
+    "libggml.so.1": "5e820654c8cb094f32273db95cf313b24980d8b53be4ccacf2ac2dc2981125e7",
+    "libllama-cli-impl.so": "ba7c0669bdf0a6de1783af42dbb794bcbdeff811e451676e70a9cd53eb9a3243",
+    "libllama-common.so.1": "0862c1043a3190cbc58ad6ed2924a9941baa621116be826848148a040f7a9414",
+    "libllama-server-impl.so": "51696141ee610ad9d6a726bd6ebf6030de443a0496e2f01713085859914ca048",
+    "libllama.so.1": "04c42f00ee1329919cdb52b0bf42ee6b239d0abc71890b5667924d9c1db1e960",
+    "llama-cli": "a74f919b66d0c4cebbff089e5cdae9719b325265b639c2bf1549bcd9ed678179",
+    "llama-server": "9a3ee226fea39730609ac30c705e26e80e5f552fd6de7e8906a71195d5489d30"
+  },
+  "b13815-x64": {
+    "libggml-base.so.1": "b852aeb512d8777ee5fdcff364ad35be2ccc3cd3ddfb6c0b4f06d5ac30dd82d4",
+    "libggml.so.1": "3ea7cba36f5470e63480fd1ee5c41bb6694bda73606eda50ca5a223110076223",
+    "libllama-cli-impl.so": "1c1d0b253a2a5aa397b98a2225437528ff2abfe04c3f7422d4ce797d6f777883",
+    "libllama-common.so.1": "5a53fea269acb581f128fa827c2b96168793fc56709507f0ccdd865b9711bb23",
+    "libllama-server-impl.so": "88dde318141b75bab146d76bad3e8eb4018e1e33e40430e56881b8c702dd8220",
+    "libllama.so.1": "7c979dbd3d8e553abe36b364f088bb9101ac80dca897ae58d6f8f6844933e599",
+    "llama-cli": "46200484317b92a3fda8d8282584e33167780695a2721429d82d26b488e7f10a",
+    "llama-server": "98ac3631d8c20fdff344320babfaa5dedabfba6ba5d873e8bb294ee121112cee"
+  }
+}

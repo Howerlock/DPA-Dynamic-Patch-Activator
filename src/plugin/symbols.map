@@ -1,0 +1,3 @@
+/* SPDX-FileCopyrightText: 2026 SEKAI | EVA Engineering contributors */
+/* SPDX-License-Identifier: MPL-2.0 */
+DPA_1 { global: dpa_v1_*; local: *; };
