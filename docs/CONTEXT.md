@@ -29,4 +29,4 @@ In the published sources, [Transformers](../src/engine-adapters/transformers/dpa
 
 ## Reading the results
 
-A matching address, changed token scores and changed text are distinct observations. None alone establishes better quality. The [full protocol](EVIDENCE.md) includes misses, matches in the prompt and matches that first appeared in a generated answer.
+A matching address, changed token scores and changed text are distinct observations. None alone establishes better quality. The [200-pair study](benchmark35/README.md) tests the public adapter and the private host independently. The [earlier trace protocol](EVIDENCE.md) includes misses, matches in the prompt and matches that first appeared in a generated answer.

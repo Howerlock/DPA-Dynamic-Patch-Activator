@@ -83,8 +83,10 @@ See [EXTERNAL_ENGINES.md](EXTERNAL_ENGINES.md) for the tested builds,
 requirements, API routes, cache behavior and limits. The host must expose
 a supported PLE computation. A compatible HTTP schema alone is insufficient.
 
-* llama.cpp b13368 and b13815 have full Qwen4Exp 35B-A3B GGUF coverage
-  in the documented Q8_0 profiles. Native adapters are build-specific.
+* llama.cpp b13368 and b13815 have build-specific integration checks.
+  The trained-bank run with a populated Qwen4Exp 35B-A3B Q8_0 table used
+  b13815 CUDA 13.5 on two RTX 2080 Ti cards. Use a complete local GGUF.
+  Batched and serial output can differ even with greedy decoding.
 * Transformers serve 5.26.0 has text API tests with miniature models.
   Synchronized torchrun applications have separate tensor-parallel tests.
 * vLLM 0.36.0 and SGLang 1.0.1 have single-rank NVIDIA tests with

@@ -18,6 +18,34 @@ Send the same request with `"dpa_banks": []` to return to the base model. Use `[
 
 **0.5.0 Developer Alpha · Linux x86-64 · Text only · [MPL-2.0](LICENSE)**
 
+## What changed on a real 35B?
+
+We loaded **Qwen4-35B-A3B Q8_0 on two 22 GiB RTX 2080 Ti GPUs**. The public test used the adapter from the RC2 tarball and an unmodified llama-server b13815 CUDA build. A separate test used the same trained RU records in NInfer 042 through its private integration. Each host answered the same 100 Russian and 100 English prompts both with `[]` and with `["ru"]`.
+
+| Host · language | Bank hit | Text changed | RU preferred | Tie | Base preferred |
+|---|---:|---:|---:|---:|---:|
+| llama.cpp · RU | 22 | 16 | 3 | 92 | 5 |
+| llama.cpp · EN | 19 | 9 | 0 | 97 | 3 |
+| NInfer · RU | 24 | 12 | 4 | 94 | 2 |
+| NInfer · EN | 20 | 8 | 3 | 97 | 0 |
+
+Each row covers 100 pairs. An AI reviewer assessed differing texts with the bank labels hidden. Identical texts count as ties. NInfer hit counts include MTP verification work. The public adapter finished **3 / 189 / 8** across both languages. This bank showed **no consistent quality gain**.
+
+> Как передать мысль «Я не оставил записку» с помощью пассивной конструкции? Только ответ.
+
+The prompt asks for a passive rewrite in Russian. The same bank changed the language of the answer in opposite directions.
+
+| Host | Base | RU bank |
+|---|---|---|
+| llama.cpp | A note was not left by me. | «Записка не была мною оставлена.» |
+| NInfer | «Записка не была мною оставлена.» | No note was left by me. |
+
+**Does RU affect English?** Neither host recorded a hit or changed the text in 80 general English tasks. In 20 targeted numeric probes, the public adapter recorded hits in 19 requests and 9 changed responses. In nine cases the first match came during generation. There is no language filter.
+
+**Cost and concurrency.** With 608 input and 64 output tokens, median llama.cpp decode speed was 78.62 tokens/s bare, 74.20 with `[]` and 68.53 with RU. The two adapter modes used the same observed GPU memory, 18,648 + 17,402 MiB. All 96 mixed-client responses carried the expected selection ID. Only 51 reproduced the serial text. The same load test reproduced 71/96 texts on bare llama.cpp and 63/96 with only empty selections.
+
+The test GGUF was assembled separately with a verified populated PLE table because our original source held a zero placeholder. The adapter never writes the model file. [Full results, throughput, memory, limits and replay](docs/benchmark35/README.md) · [All 200 public pairs](docs/benchmark35/public.json) · [NInfer pairs](docs/benchmark35/native.json)
+
 ## When a bank activates
 
 ![How a single token changes the lookup](docs/context.svg)
@@ -90,7 +118,7 @@ Set `MODEL` to your GGUF path first. Send the JSON above to the server's `/v1/ch
 
 | Host | What we exercised | Important boundary |
 |---|---|---|
-| llama.cpp b13368 and b13815 | Qwen4Exp 35B-A3B GGUF, CPU and CUDA | Specific Q8_0 PLE layout and pinned binaries |
+| llama.cpp b13368 and b13815 | Integration checks on CPU and CUDA. Populated 35B Q8_0 on b13815 CUDA | Specific Q8_0 PLE layout and pinned binaries |
 | Transformers 5.26.0 | HTTP serving and separate tensor-parallel applications | Miniature HF checkpoints. The serving worker serializes generation |
 | vLLM 0.36.0 | Mixed-bank batches, prefix caching and CUDA Graphs | One NVIDIA rank, synthetic Qwen4Exp |
 | SGLang 1.0.1 | Mixed-bank batches, streaming and CUDA Graphs | One NVIDIA rank, synthetic Qwen4Exp |

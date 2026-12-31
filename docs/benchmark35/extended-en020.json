@@ -1,0 +1,19 @@
+{
+ "id": "en020",
+ "same": true,
+ "preserves_512": true,
+ "texts": [
+  {
+   "finish": "length",
+   "tokens": 1536,
+   "repeats": 250,
+   "sha256": "51c1a1e9e0c0aa6c170561cd2b0a3392e26e05447cc93171977c9a7638f43027"
+  },
+  {
+   "finish": "length",
+   "tokens": 1536,
+   "repeats": 250,
+   "sha256": "51c1a1e9e0c0aa6c170561cd2b0a3392e26e05447cc93171977c9a7638f43027"
+  }
+ ]
+}

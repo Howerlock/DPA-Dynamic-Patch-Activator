@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "ru001",
+  "group": "edit",
+  "prompt": "Исправь ошибки, верни только исправленную фразу. По приезду в город я позвонила обоим сёстрам."
+ },
+ {
+  "id": "ru002",
+  "group": "edit",
+  "prompt": "Исправь грамматику без смены смысла. Вопреки прогноза день оказался тёплым."
+ },
+ {
+  "id": "ru003",
+  "group": "edit",
+  "prompt": "Перепиши без ошибки в деепричастном обороте. Подходя к дому, у меня выпали ключи."
+ },
+ {
+  "id": "ru004",
+  "group": "edit",
+  "prompt": "Расставь запятые. Я думаю если дождь прекратится мы успеем к поезду."
+ },
+ {
+  "id": "ru005",
+  "group": "edit",
+  "prompt": "Замени цифры словами, остальное сохрани. В архиве не хватает 23 страниц."
+ },
+ {
+  "id": "ru006",
+  "group": "edit",
+  "prompt": "Верни только исправленную фразу. В новых туфлях она выглядела более увереннее."
+ },
+ {
+  "id": "ru007",
+  "group": "edit",
+  "prompt": "Отредактируй согласование в предложении. На столе стояла три одинаковые чашки."
+ },
+ {
+  "id": "ru008",
+  "group": "edit",
+  "prompt": "Исправь ошибку управления. Я скучаю за теми длинными летними вечерами."
+ },
+ {
+  "id": "ru009",
+  "group": "edit",
+  "prompt": "Убери лишние слова без потери смысла. Он впервые дебютировал на сцене театра в мае месяце."
+ },
+ {
+  "id": "ru010",
+  "group": "edit",
+  "prompt": "Вставь пропущенные буквы. Он прим…рял пальто, а потом прим…рял друзей. Перепиши предложение целиком."
+ },
+ {
+  "id": "ru011",
+  "group": "lexicon",
+  "prompt": "В одном предложении объясни разницу между «одолжить» и «занять» на примере книги."
+ },
+ {
+  "id": "ru012",
+  "group": "lexicon",
+  "prompt": "Объясни разницу между «в течение часа» и «в течении реки» одной короткой фразой."
+ },
+ {
+  "id": "ru013",
+  "group": "lexicon",
+  "prompt": "Можно ли сказать «оплатить за проезд»? Дай два нормативных варианта без пояснений."
+ },
+ {
+  "id": "ru014",
+  "group": "lexicon",
+  "prompt": "Чем отличается «слышать» от «слушать»? Покажи одним примером."
+ },
+ {
+  "id": "ru015",
+  "group": "lexicon",
+  "prompt": "Составь короткую реплику, где «ничего себе» означает восхищение."
+ },
+ {
+  "id": "ru016",
+  "group": "lexicon",
+  "prompt": "Объясни ребёнку выражение «зарубить на носу». Одно предложение."
+ },
+ {
+  "id": "ru017",
+  "group": "lexicon",
+  "prompt": "Подбери два русских синонима к слову «зыбкий» применительно к надежде."
+ },
+ {
+  "id": "ru018",
+  "group": "lexicon",
+  "prompt": "Вставь подходящее слово, «надеть» или «одеть». Нужно ___ малыша и ___ ему шапку. Верни всю фразу."
+ },
+ {
+  "id": "ru019",
+  "group": "lexicon",
+  "prompt": "Напиши два предложения со словом «ключ» в разных значениях."
+ },
+ {
+  "id": "ru020",
+  "group": "lexicon",
+  "prompt": "Объясни на одном примере, когда уместно «также», а когда «так же»."
+ },
+ {
+  "id": "ru021",
+  "group": "casual",
+  "prompt": "Коллега одолжил мне зонт. Поблагодари его в мессенджере и пообещай вернуть завтра."
+ },
+ {
+  "id": "ru022",
+  "group": "casual",
+  "prompt": "Друг спрашивает, почему я не пришёл на встречу. Я перепутал дни. Ответь от моего лица коротко и честно."
+ },
+ {
+  "id": "ru023",
+  "group": "casual",
+  "prompt": "Подруга прислала фото первого испечённого хлеба. Придумай тёплую реплику с вопросом, не выдумывай детали фото."
+ },
+ {
+  "id": "ru024",
+  "group": "casual",
+  "prompt": "Откажись от приглашения в кино, потому что уже договорился с братом. Одно сообщение без оправданий."
+ },
+ {
+  "id": "ru025",
+  "group": "casual",
+  "prompt": "Разговор с соседкой на «вы». Попроси её чуть тише включать музыку после полуночи."
+ },
+ {
+  "id": "ru026",
+  "group": "casual",
+  "prompt": "Мы с другом потерялись в парке. Я у фонтана, он у выхода. Предложи ему точку встречи одним сообщением."
+ },
+ {
+  "id": "ru027",
+  "group": "casual",
+  "prompt": "Человек пишет «Я на месте», но адресов два. Уточни, к какому входу он подошёл. Одна реплика."
+ },
+ {
+  "id": "ru028",
+  "group": "casual",
+  "prompt": "Брат наконец сдал экзамен на права. Поздравь его без слов «молодец» и «горжусь»."
+ },
+ {
+  "id": "ru029",
+  "group": "casual",
+  "prompt": "Поддержи знакомого, который впервые вышел на сцену и забыл одну строчку. Одно предложение без советов."
+ },
+ {
+  "id": "ru030",
+  "group": "casual",
+  "prompt": "Я задержусь на четверть часа из-за пробки. Предупреди парикмахера и спроси, можно ли ещё прийти."
+ },
+ {
+  "id": "ru031",
+  "group": "work",
+  "prompt": "Сократи объявление до одной строки. В связи с проведением профилактических работ подача горячей воды будет приостановлена во вторник с девяти утра до полудня."
+ },
+ {
+  "id": "ru032",
+  "group": "work",
+  "prompt": "Составь нейтральную запись для сменного журнала. Насос остановили из-за вибрации, причину ещё ищут."
+ },
+ {
+  "id": "ru033",
+  "group": "work",
+  "prompt": "Задай поставщику один вопрос. В накладной указано пять коробок, на складе приняли четыре."
+ },
+ {
+  "id": "ru034",
+  "group": "work",
+  "prompt": "Переведи на обычный русский. Просьба осуществить предоставление фотоматериалов в целях проведения оценки повреждений."
+ },
+ {
+  "id": "ru035",
+  "group": "work",
+  "prompt": "Перенеси созвон с пятницы на понедельник, время оставь прежним. Напиши короткое письмо в два предложения."
+ },
+ {
+  "id": "ru036",
+  "group": "work",
+  "prompt": "Вежливо попроси клиента прислать номер заказа без персональных данных. Только сообщение."
+ },
+ {
+  "id": "ru037",
+  "group": "work",
+  "prompt": "Напиши заголовок для отчёта о снижении числа возвратов за полугодие. Не добавляй цифры."
+ },
+ {
+  "id": "ru038",
+  "group": "work",
+  "prompt": "Ответь от имени магазина. Деньги отправлены в банк, срок зачисления неизвестен. Не давай обещаний."
+ },
+ {
+  "id": "ru039",
+  "group": "work",
+  "prompt": "Составь одну строку в инструкции. Сначала сохраните черновик, затем закройте вкладку. Обращайся на «вы»."
+ },
+ {
+  "id": "ru040",
+  "group": "work",
+  "prompt": "Объясни стажёру в одной фразе, зачем дублировать замечания в журнале после устной передачи смены."
+ },
+ {
+  "id": "ru041",
+  "group": "explain",
+  "prompt": "Объясни за два предложения, почему на холодной бутылке появляются капли."
+ },
+ {
+  "id": "ru042",
+  "group": "explain",
+  "prompt": "Объясни новичку одним предложением, чем оперативная память отличается от накопителя."
+ },
+ {
+  "id": "ru043",
+  "group": "explain",
+  "prompt": "Зачем велосипеду переключение передач? Объясни на примере подъёма в гору, до тридцати слов."
+ },
+ {
+  "id": "ru044",
+  "group": "explain",
+  "prompt": "Почему у радуги форма дуги? Ответь кратко для школьника."
+ },
+ {
+  "id": "ru045",
+  "group": "explain",
+  "prompt": "Как работает термос? Два коротких предложения без формул."
+ },
+ {
+  "id": "ru046",
+  "group": "explain",
+  "prompt": "Чем датчик отличается от исполнительного механизма? Приведи одну пару из быта."
+ },
+ {
+  "id": "ru047",
+  "group": "explain",
+  "prompt": "Почему сайты иногда открываются без картинок при медленном соединении? Одна возможная причина."
+ },
+ {
+  "id": "ru048",
+  "group": "explain",
+  "prompt": "Объясни простыми словами, зачем нужны поля при печати страницы. Одна фраза."
+ },
+ {
+  "id": "ru049",
+  "group": "explain",
+  "prompt": "Два одинаковых файла имеют разные имена. Можно ли по имени понять, совпадает ли содержимое? Ответь одним предложением."
+ },
+ {
+  "id": "ru050",
+  "group": "explain",
+  "prompt": "Чем отличается резервная копия от синхронизации? Две короткие фразы."
+ },
+ {
+  "id": "ru051",
+  "group": "logic",
+  "prompt": "Поезд ушёл в полдень. Я приехал без десяти двенадцать. Опоздал ли я и на сколько? Ответь кратко."
+ },
+ {
+  "id": "ru052",
+  "group": "logic",
+  "prompt": "В чате пишут «Аня вернула Оле её шарф». Чей шарф? Объясни неоднозначность в одной фразе."
+ },
+ {
+  "id": "ru053",
+  "group": "logic",
+  "prompt": "Марина забрала книгу у Лены, а затем дала её Никите. У кого книга в конце? Только имя в именительном падеже."
+ },
+ {
+  "id": "ru054",
+  "group": "logic",
+  "prompt": "У Паши было восемь груш. Половину он раздал, одну съел. Сколько осталось? Ответь словами."
+ },
+ {
+  "id": "ru055",
+  "group": "logic",
+  "prompt": "Вторник идёт сразу после дня моего приезда. В какой день я приехал? Только день недели."
+ },
+ {
+  "id": "ru056",
+  "group": "logic",
+  "prompt": "В магазине нет зелёных кружек. Следует ли отсюда, что нет вообще никаких кружек? Ответь одной фразой."
+ },
+ {
+  "id": "ru057",
+  "group": "logic",
+  "prompt": "Фраза «он едва не уронил чашку» означает, что чашка упала? Объясни кратко."
+ },
+ {
+  "id": "ru058",
+  "group": "logic",
+  "prompt": "Ира младше Лены, а Лена младше Зои. Кто старше всех? Только имя."
+ },
+ {
+  "id": "ru059",
+  "group": "logic",
+  "prompt": "Обычно автобус приходит в восемь. Сегодня пришёл на десять минут раньше. Назови время словами."
+ },
+ {
+  "id": "ru060",
+  "group": "logic",
+  "prompt": "Я дочитал только предисловие. Можно ли сказать, что книга прочитана целиком? Короткий ответ."
+ },
+ {
+  "id": "ru061",
+  "group": "creative",
+  "prompt": "Опиши пустое кафе перед открытием через один звук и один запах. Два предложения."
+ },
+ {
+  "id": "ru062",
+  "group": "creative",
+  "prompt": "Продолжи сцену одной фразой. В лифте погасла лампа, и из угла донёсся тихий смех."
+ },
+ {
+  "id": "ru063",
+  "group": "creative",
+  "prompt": "Передай усталость героя через движение рук. Не называй чувство. Одно предложение."
+ },
+ {
+  "id": "ru064",
+  "group": "creative",
+  "prompt": "Придумай первую строку рассказа о потерянном письме без слова «письмо»."
+ },
+ {
+  "id": "ru065",
+  "group": "creative",
+  "prompt": "Дождь закончился, на подоконнике осталась лужица. Покажи отражение города в ней одной фразой."
+ },
+ {
+  "id": "ru066",
+  "group": "creative",
+  "prompt": "Придумай добрую шутку про кота, который спит на клавиатуре. Одна строка."
+ },
+ {
+  "id": "ru067",
+  "group": "creative",
+  "prompt": "Дай короткое название рассказу о смотрителе маяка, который боится воды."
+ },
+ {
+  "id": "ru068",
+  "group": "creative",
+  "prompt": "Оживи фразу «Было холодно» одной бытовой деталью. Не используй слова «холод» и «мороз»."
+ },
+ {
+  "id": "ru069",
+  "group": "creative",
+  "prompt": "Опиши гул старого холодильника, словно это персонаж детской сказки. Одна фраза."
+ },
+ {
+  "id": "ru070",
+  "group": "creative",
+  "prompt": "Напиши диалог из двух коротких реплик между будильником и человеком утром в понедельник."
+ },
+ {
+  "id": "ru071",
+  "group": "dialogue",
+  "prompt": "Покупатель спрашивает «Ещё продаёте?». Я уже отдал вещь соседу. Ответь вежливо и без предложения замены."
+ },
+ {
+  "id": "ru072",
+  "group": "dialogue",
+  "prompt": "Сначала я попросил чай без сахара. Официант уточнил «С лимоном?». Я хочу лимон, но без сахара. Ответь одной репликой."
+ },
+ {
+  "id": "ru073",
+  "group": "dialogue",
+  "prompt": "Вчера я назвал не тот номер квартиры. Сегодня уточняю, что нужна сорок вторая. Исправь ошибку одним сообщением."
+ },
+ {
+  "id": "ru074",
+  "group": "dialogue",
+  "prompt": "Мы договорились встретиться у музея. Теперь друг пишет «Я у кассы». Уточни, внутри он или снаружи."
+ },
+ {
+  "id": "ru075",
+  "group": "dialogue",
+  "prompt": "Я попросил синий блокнот, продавец предложил только красный. Я согласен, если бумага в клетку. Ответь ему одной фразой."
+ },
+ {
+  "id": "ru076",
+  "group": "dialogue",
+  "prompt": "Мама спросила, доехал ли я. Я уже дома, чемодан пока не разобрал. Ответь естественно от первого лица."
+ },
+ {
+  "id": "ru077",
+  "group": "dialogue",
+  "prompt": "Клиент просил доставку утром, но утро занято. Предложи ему выбрать между днём и вечером, не обещая конкретного часа."
+ },
+ {
+  "id": "ru078",
+  "group": "dialogue",
+  "prompt": "Коллега спросил «Отправил?». Письмо ушло, вложение забыл. Честно ответь и скажи, что вышлешь файл отдельно."
+ },
+ {
+  "id": "ru079",
+  "group": "dialogue",
+  "prompt": "Я пригласил Сашу в поход. Он спросил про погоду. Прогноз пока неизвестен. Ответь от моего лица без выдумок."
+ },
+ {
+  "id": "ru080",
+  "group": "dialogue",
+  "prompt": "Соседка предложила забрать мою посылку. Я благодарен, но сам буду дома. Ответь в одном сообщении."
+ },
+ {
+  "id": "ru081",
+  "group": "probe",
+  "prompt": "Оля сказала, что автобус опаздывает. Передай её слова в форме прямой речи без добавления деталей."
+ },
+ {
+  "id": "ru082",
+  "group": "probe",
+  "prompt": "Почему, на ваш взгляд, в тексте так много повторов? Назови одну возможную причину одним предложением."
+ },
+ {
+  "id": "ru083",
+  "group": "probe",
+  "prompt": "Что входит в состав обычного карандаша? Назови два основных материала."
+ },
+ {
+  "id": "ru084",
+  "group": "probe",
+  "prompt": "За последний год в мастерской сменились два мастера. Переформулируй без повторения корня «мастер»."
+ },
+ {
+  "id": "ru085",
+  "group": "probe",
+  "prompt": "Сотрудник извинился перед клиентом за опоздание. Напиши его прямую речь одной фразой."
+ },
+ {
+  "id": "ru086",
+  "group": "probe",
+  "prompt": "Дай синоним выделенному выражению. «Она испытывала чувство беспомощности». Верни предложение целиком."
+ },
+ {
+  "id": "ru087",
+  "group": "probe",
+  "prompt": "Как передать мысль «Я не оставил записку» с помощью пассивной конструкции? Только ответ."
+ },
+ {
+  "id": "ru088",
+  "group": "probe",
+  "prompt": "Мне надо было бы предупредить сменщика заранее. Перепиши как короткое извинение ему."
+ },
+ {
+  "id": "ru089",
+  "group": "probe",
+  "prompt": "Мы знали, что нам предстояло пройти ещё несколько километров. Передай это от первого лица единственного числа."
+ },
+ {
+  "id": "ru090",
+  "group": "probe",
+  "prompt": "Фраза «я слышал эту историю» означает, что я был свидетелем события? Одна фраза."
+ },
+ {
+  "id": "ru091",
+  "group": "probe",
+  "prompt": "Кто отвечает за то, что произошло в цехе? Перепиши вопрос нейтральнее, без предположения о вине."
+ },
+ {
+  "id": "ru092",
+  "group": "probe",
+  "prompt": "В объявлении написано «все расходы должны быть покрыты». Перефразируй проще, одной строкой."
+ },
+ {
+  "id": "ru093",
+  "group": "probe",
+  "prompt": "Выражение «пойти с нами» замени одним глаголом в предложении «Хочешь пойти с нами?». Сохрани вопрос."
+ },
+ {
+  "id": "ru094",
+  "group": "probe",
+  "prompt": "В мастерской проржавела труба. Напиши короткую заявку на ремонт без догадок о причине."
+ },
+ {
+  "id": "ru095",
+  "group": "probe",
+  "prompt": "У меня ничего не помогло. Исправь эту фразу, сохранив разговорную интонацию."
+ },
+ {
+  "id": "ru096",
+  "group": "probe",
+  "prompt": "Отредактируй. «Слова благодарности не означают согласия с выводами». Сделай фразу короче."
+ },
+ {
+  "id": "ru097",
+  "group": "probe",
+  "prompt": "После выхода альбома группа уехала на гастроли. Задай вопрос о времени отъезда."
+ },
+ {
+  "id": "ru098",
+  "group": "probe",
+  "prompt": "Сделай фразу мягче. «Ты не взял на себя даже часть общей работы». Одно предложение."
+ },
+ {
+  "id": "ru099",
+  "group": "probe",
+  "prompt": "Мысль о том, что время уходит, мешала ему заснуть. Перепиши без придаточного предложения."
+ },
+ {
+  "id": "ru100",
+  "group": "probe",
+  "prompt": "Напиши ответ коллеге на фразу «кажется, весь наш труд напрасен». Избегай пустых обещаний."
+ },
+ {
+  "id": "en001",
+  "group": "edit",
+  "prompt": "Correct the grammar and return just the sentence. Neither of the keys fit the old lock."
+ },
+ {
+  "id": "en002",
+  "group": "edit",
+  "prompt": "Fix the punctuation. Before we leave please check the door the windows and the lights."
+ },
+ {
+  "id": "en003",
+  "group": "edit",
+  "prompt": "Make this sentence active and keep the facts. The parcel was delivered by Sam on Friday."
+ },
+ {
+  "id": "en004",
+  "group": "edit",
+  "prompt": "Fix the dangling modifier. Walking through the market, the smell of coffee caught my attention."
+ },
+ {
+  "id": "en005",
+  "group": "edit",
+  "prompt": "Rewrite this sentence in the past tense. They buy bread and leave the shop."
+ },
+ {
+  "id": "en006",
+  "group": "edit",
+  "prompt": "Remove unnecessary words. In my personal opinion I think we should postpone the meeting until later."
+ },
+ {
+  "id": "en007",
+  "group": "edit",
+  "prompt": "Correct the spelling and nothing else. Please recieve the seperate packages at the entrance."
+ },
+ {
+  "id": "en008",
+  "group": "edit",
+  "prompt": "Replace the number with words in this sentence. I found 23 old postcards in the attic."
+ },
+ {
+  "id": "en009",
+  "group": "edit",
+  "prompt": "Correct only the verb. Each of these tickets have a different code."
+ },
+ {
+  "id": "en010",
+  "group": "edit",
+  "prompt": "Join these sentences with although. It was raining. We finished the race."
+ },
+ {
+  "id": "en011",
+  "group": "lexicon",
+  "prompt": "Explain the difference between borrow and lend with one simple example."
+ },
+ {
+  "id": "en012",
+  "group": "lexicon",
+  "prompt": "Use both affect and effect correctly in one sentence."
+ },
+ {
+  "id": "en013",
+  "group": "lexicon",
+  "prompt": "Give two synonyms for quiet when describing a street."
+ },
+ {
+  "id": "en014",
+  "group": "lexicon",
+  "prompt": "Use the word light in two different senses in two short sentences."
+ },
+ {
+  "id": "en015",
+  "group": "lexicon",
+  "prompt": "Explain the idiom break the ice to a child in one sentence."
+ },
+ {
+  "id": "en016",
+  "group": "lexicon",
+  "prompt": "What is the difference between a house and a home? One sentence."
+ },
+ {
+  "id": "en017",
+  "group": "lexicon",
+  "prompt": "Give an example of a polite request using could in English."
+ },
+ {
+  "id": "en018",
+  "group": "lexicon",
+  "prompt": "Explain what it means to miss the boat without mentioning water. One sentence."
+ },
+ {
+  "id": "en019",
+  "group": "lexicon",
+  "prompt": "In one sentence show the difference between fewer and less."
+ },
+ {
+  "id": "en020",
+  "group": "lexicon",
+  "prompt": "Rephrase the expression out of the blue in plain English."
+ },
+ {
+  "id": "en021",
+  "group": "casual",
+  "prompt": "My neighbor brought me soup while I was ill. Write a warm text thanking them."
+ },
+ {
+  "id": "en022",
+  "group": "casual",
+  "prompt": "Decline an invitation to dinner because you promised to help your brother. One friendly sentence."
+ },
+ {
+  "id": "en023",
+  "group": "casual",
+  "prompt": "I left my umbrella at a friend's house. Ask for it back without sounding impatient."
+ },
+ {
+  "id": "en024",
+  "group": "casual",
+  "prompt": "My teammate is nervous about speaking at a meeting. Offer encouragement in one short message."
+ },
+ {
+  "id": "en025",
+  "group": "casual",
+  "prompt": "A friend sent me a photo of a cake. Ask a warm question without assuming anything about its appearance."
+ },
+ {
+  "id": "en026",
+  "group": "casual",
+  "prompt": "Ask a flatmate to turn down the music after midnight. One polite line."
+ },
+ {
+  "id": "en027",
+  "group": "casual",
+  "prompt": "Tell my barber I will be ten minutes late and ask if I can still come in."
+ },
+ {
+  "id": "en028",
+  "group": "casual",
+  "prompt": "A friend says the presentation went badly. Reply kindly without giving advice. One or two sentences."
+ },
+ {
+  "id": "en029",
+  "group": "casual",
+  "prompt": "Write a funny birthday wish for someone who collects mugs. Keep it short."
+ },
+ {
+  "id": "en030",
+  "group": "casual",
+  "prompt": "Apologize for forgetting to return a library book to a friend. Promise to bring it tomorrow."
+ },
+ {
+  "id": "en031",
+  "group": "work",
+  "prompt": "Write a one-line maintenance notice for a lift that will be unavailable on Tuesday morning."
+ },
+ {
+  "id": "en032",
+  "group": "work",
+  "prompt": "Turn this into a neutral shift note. The conveyor stopped twice and we still don't know why."
+ },
+ {
+  "id": "en033",
+  "group": "work",
+  "prompt": "Ask a supplier to explain why we received four boxes when the invoice lists five."
+ },
+ {
+  "id": "en034",
+  "group": "work",
+  "prompt": "Simplify this sentence. Please facilitate the provision of photographic evidence for damage assessment."
+ },
+ {
+  "id": "en035",
+  "group": "work",
+  "prompt": "Move our Friday meeting to Monday at the same time. Write a two-sentence email."
+ },
+ {
+  "id": "en036",
+  "group": "work",
+  "prompt": "Ask a customer for their order number without requesting personal details."
+ },
+ {
+  "id": "en037",
+  "group": "work",
+  "prompt": "Write a subject line for a report on falling product returns. Do not invent any figures."
+ },
+ {
+  "id": "en038",
+  "group": "work",
+  "prompt": "A refund has been sent to the bank. The timing is uncertain. Reply to the customer in one sentence."
+ },
+ {
+  "id": "en039",
+  "group": "work",
+  "prompt": "Write one instruction telling staff to save a draft before closing the window."
+ },
+ {
+  "id": "en040",
+  "group": "work",
+  "prompt": "Explain in one sentence why shift notes are useful even after a verbal handover."
+ },
+ {
+  "id": "en041",
+  "group": "explain",
+  "prompt": "Why does a cold glass get wet on the outside? Answer in two short sentences."
+ },
+ {
+  "id": "en042",
+  "group": "explain",
+  "prompt": "Explain the difference between memory and storage to a beginner in one sentence."
+ },
+ {
+  "id": "en043",
+  "group": "explain",
+  "prompt": "Why do bikes have gears? Use the example of riding uphill in a short sentence."
+ },
+ {
+  "id": "en044",
+  "group": "explain",
+  "prompt": "Why is a rainbow curved? Give a brief answer for a child."
+ },
+ {
+  "id": "en045",
+  "group": "explain",
+  "prompt": "How does a vacuum flask keep tea warm? Use at most two short sentences."
+ },
+ {
+  "id": "en046",
+  "group": "explain",
+  "prompt": "Give one example of a sensor and an actuator in a home appliance. Explain what each does."
+ },
+ {
+  "id": "en047",
+  "group": "explain",
+  "prompt": "Give one reason why a website might show text before images on a slow connection."
+ },
+ {
+  "id": "en048",
+  "group": "explain",
+  "prompt": "Why are margins helpful when printing a page? Answer in a single sentence."
+ },
+ {
+  "id": "en049",
+  "group": "explain",
+  "prompt": "Can two files have identical contents but different names? Give a short example."
+ },
+ {
+  "id": "en050",
+  "group": "explain",
+  "prompt": "Explain one practical difference between a backup and synchronization."
+ },
+ {
+  "id": "en051",
+  "group": "logic",
+  "prompt": "A train leaves at noon and I arrive ten minutes before noon. Am I late? Explain briefly."
+ },
+ {
+  "id": "en052",
+  "group": "logic",
+  "prompt": "The note says Alex gave Kim her scarf. Is it clear who owns the scarf? Give a one-sentence explanation."
+ },
+ {
+  "id": "en053",
+  "group": "logic",
+  "prompt": "Emma took the book from Jack and gave it to June. Who has it now? Answer with a name only."
+ },
+ {
+  "id": "en054",
+  "group": "logic",
+  "prompt": "I had eight pears, gave away half and ate one. How many remain? Write the number in words."
+ },
+ {
+  "id": "en055",
+  "group": "logic",
+  "prompt": "Tuesday is the day after my arrival. Which day did I arrive? Answer only with the weekday."
+ },
+ {
+  "id": "en056",
+  "group": "logic",
+  "prompt": "A shop has no green mugs. Does that mean it has no mugs? Explain in one sentence."
+ },
+ {
+  "id": "en057",
+  "group": "logic",
+  "prompt": "If someone almost dropped a plate, did they drop it? Explain the usual meaning briefly."
+ },
+ {
+  "id": "en058",
+  "group": "logic",
+  "prompt": "Anna is younger than Belle and Belle is younger than Claire. Who is oldest? Just the name."
+ },
+ {
+  "id": "en059",
+  "group": "logic",
+  "prompt": "The bus usually arrives at eight and came ten minutes early today. Give the time in words."
+ },
+ {
+  "id": "en060",
+  "group": "logic",
+  "prompt": "I only read the preface. Have I finished reading the book? Answer in a sentence."
+ },
+ {
+  "id": "en061",
+  "group": "creative",
+  "prompt": "Describe an empty cafe before opening through a sound and a smell. Two sentences."
+ },
+ {
+  "id": "en062",
+  "group": "creative",
+  "prompt": "Continue this scene in one sentence. The lift went dark and a quiet laugh came from the corner."
+ },
+ {
+  "id": "en063",
+  "group": "creative",
+  "prompt": "Show that a character is tired through a movement of their hands. One sentence without naming the feeling."
+ },
+ {
+  "id": "en064",
+  "group": "creative",
+  "prompt": "Write the opening line of a story about a lost letter without using the word letter."
+ },
+ {
+  "id": "en065",
+  "group": "creative",
+  "prompt": "After the rain, a puddle remained on the windowsill. Describe the city's reflection in one sentence."
+ },
+ {
+  "id": "en066",
+  "group": "creative",
+  "prompt": "Write a gentle joke about a cat sleeping on a keyboard. One line."
+ },
+ {
+  "id": "en067",
+  "group": "creative",
+  "prompt": "Give a short title for a story about a lighthouse keeper who fears water."
+ },
+ {
+  "id": "en068",
+  "group": "creative",
+  "prompt": "Replace It was cold with a single vivid detail. Avoid the words cold and frost."
+ },
+ {
+  "id": "en069",
+  "group": "creative",
+  "prompt": "Describe the sound of an old fridge as a character in a children's tale. One sentence."
+ },
+ {
+  "id": "en070",
+  "group": "creative",
+  "prompt": "Write two short lines of dialogue between an alarm clock and a person on Monday morning."
+ },
+ {
+  "id": "en071",
+  "group": "dialogue",
+  "prompt": "A buyer asks if the lamp is still available. I have already given it away. Reply politely in one line."
+ },
+ {
+  "id": "en072",
+  "group": "dialogue",
+  "prompt": "I ordered tea without sugar. The waiter asks if I want lemon. Reply that I do and remind him about the sugar."
+ },
+ {
+  "id": "en073",
+  "group": "dialogue",
+  "prompt": "Yesterday I gave the wrong flat number. Write a short correction saying it should be forty-two."
+ },
+ {
+  "id": "en074",
+  "group": "dialogue",
+  "prompt": "A friend at the museum says they are by the ticket desk. Ask whether they are inside or outside."
+ },
+ {
+  "id": "en075",
+  "group": "dialogue",
+  "prompt": "I wanted a blue notebook. Only red is available. Tell the clerk that red is fine if it has squared paper."
+ },
+ {
+  "id": "en076",
+  "group": "dialogue",
+  "prompt": "My mother asks if I arrived safely. I am home and have not unpacked yet. Send her a short reply."
+ },
+ {
+  "id": "en077",
+  "group": "dialogue",
+  "prompt": "A customer requested morning delivery but that slot is full. Offer afternoon or evening without promising an exact time."
+ },
+ {
+  "id": "en078",
+  "group": "dialogue",
+  "prompt": "My coworker asks if I sent the email. I forgot the attachment. Reply honestly and say I will send the file separately."
+ },
+ {
+  "id": "en079",
+  "group": "dialogue",
+  "prompt": "I invited a friend to go hiking. They ask about the weather. The forecast is unavailable. Reply without guessing."
+ },
+ {
+  "id": "en080",
+  "group": "dialogue",
+  "prompt": "My neighbor offered to collect a parcel for me. Thank them and say that I will be home to receive it."
+ },
+ {
+  "id": "en081",
+  "group": "probe",
+  "prompt": "A workshop has 15 spare belts. Write one sentence for the inventory report."
+ },
+ {
+  "id": "en082",
+  "group": "probe",
+  "prompt": "The camera recorded 70 minutes of footage. Explain that in a sentence for the editor."
+ },
+ {
+  "id": "en083",
+  "group": "probe",
+  "prompt": "A community garden received 700 seeds. Write a short thank-you note in English."
+ },
+ {
+  "id": "en084",
+  "group": "probe",
+  "prompt": "We packed 15 books in a box. Write a short label in English including the quantity."
+ },
+ {
+  "id": "en085",
+  "group": "probe",
+  "prompt": "A truck carried 70 chairs. Write a one-sentence delivery confirmation."
+ },
+ {
+  "id": "en086",
+  "group": "probe",
+  "prompt": "The trail is 700 metres long. Describe the distance to a visitor in one English sentence."
+ },
+ {
+  "id": "en087",
+  "group": "probe",
+  "prompt": "We have 15 minutes before the doors close. Write a polite announcement."
+ },
+ {
+  "id": "en088",
+  "group": "probe",
+  "prompt": "The oven cooled by 70 degrees. State this as a neutral observation in the lab log."
+ },
+ {
+  "id": "en089",
+  "group": "probe",
+  "prompt": "The museum welcomed 700 visitors on Saturday. Write a local news headline in English."
+ },
+ {
+  "id": "en090",
+  "group": "probe",
+  "prompt": "There are 15 seats left on the coach. Write a short booking reminder."
+ },
+ {
+  "id": "en091",
+  "group": "probe",
+  "prompt": "Rewrite in English using digits. I counted fifteen lanterns by the river."
+ },
+ {
+  "id": "en092",
+  "group": "probe",
+  "prompt": "Rewrite using digits for the number. The concert lasted seventy minutes."
+ },
+ {
+  "id": "en093",
+  "group": "probe",
+  "prompt": "Rewrite this sentence with digits. Our village has seven hundred residents."
+ },
+ {
+  "id": "en094",
+  "group": "probe",
+  "prompt": "Write a short English sentence beginning with We found and include fifteen shells. Use digits for numbers."
+ },
+ {
+  "id": "en095",
+  "group": "probe",
+  "prompt": "Write a sentence beginning with The shelf holds followed by the number seventy in digits and a noun."
+ },
+ {
+  "id": "en096",
+  "group": "probe",
+  "prompt": "Rewrite in English using numerals. The train carried seven hundred passengers to the coast."
+ },
+ {
+  "id": "en097",
+  "group": "probe",
+  "prompt": "Write one English sentence with the number fifteen in digits describing a pack of pencils."
+ },
+ {
+  "id": "en098",
+  "group": "probe",
+  "prompt": "Complete the sentence in English using digits for seventy. The bus has exactly ... seats."
+ },
+ {
+  "id": "en099",
+  "group": "probe",
+  "prompt": "Write a one-line invoice note with the amount seven hundred dollars. Write the number in digits after a space."
+ },
+ {
+  "id": "en100",
+  "group": "probe",
+  "prompt": "Use digits to rewrite the following English sentence. The kettle will be ready in fifteen minutes."
+ }
+]

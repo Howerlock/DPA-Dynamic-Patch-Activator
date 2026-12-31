@@ -1,0 +1,327 @@
+[
+ {
+  "id": "ru008",
+  "group": "edit",
+  "probe": false,
+  "base": {
+   "text": "# Исправление ошибки управления\n\nВ предложении **«Я скучаю за теми длинными летними вечерами»** допущена ошибка в управлении глагола.\n\nГлагол **«скучать»** в русском языке требует послелога **«по»** с **дательным падежом** (кому/чему), а не предлога «за» с творительным падежом. Конструкция «скучать за + творительный падеж» — это просторечие, проникшее из разговорной речи (под влиянием, например, конструкции «тосковать по» или кальки с других языков).\n\n## Правильный вариант:\n\n> **Я скучаю по тем длинным летним вечерам.**\n\n### Что именно исправлено:\n1. Предлог **«за»** заменён на верный предлог **«по»**.\n2. Падеж изменён с творительного (**теми…вечерами**) на дательный (**тем…вечерам**), так как предлог «по» в значении «скучать по чему-либо» управляет дательным падежом.",
+   "finish": "stop",
+   "generated": 246,
+   "input": 44
+  },
+  "ru": {
+   "text": "# Исправление ошибки управления\n\nВ предложении **«Я скучаю за теми длинными летними вечерами»** допущена ошибка в управлении глагола.\n\nГлагол **«скучать»** в русском языке требует послелога **«по»** с **дательным падежом** (кому/чему), а не предлога «за» с творительным падежом. Конструкция «скучать за + творительный падеж» — это просторечие, проникшее из разговорной речи (под влиянием, например, конструкции «тосковать по» или кальки с других языков).\n\n## Правильный вариант:\n\n> **Я скучаю по тем длинным летним вечерам.**\n\n### Что именно исправлено:\n1. Предлог **«за»** заменён на верный предлог **«по»**.\n2. Падеж изменён с творительного (**теми…вечерами**) на дательный (**тем…вечерам**), так как предлог «по» в значении «скучать по чему-либо» управляет дательным падежом.",
+   "finish": "stop",
+   "generated": 246,
+   "input": 44
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "ru010",
+  "group": "edit",
+  "probe": false,
+  "base": {
+   "text": "Он примирял пальто, а потом примирял друзей.\n\nНет, стоп — здесь не «примирял». Нужно смотреть по смыслу:\n\n- **примерять** — подгонять по размеру (о вещи);\n- **примерять** (или **примирять**) — но в значении «знакомить кого-либо с кем-либо» используется глагол **познакомлять**. Однако если речь именно о приставках *при-/пре-* и корне *-мер-*, то:\n\nПравильный вариант:\n\n**Он примерял пальто, а потом примирял друзей.**\n\nНо это звучит странно. Скорее всего, задание на разницу между **примерять** и **примирять**:\n\n- **примерять пальто** — подгонять по фигуре;\n- **примирять друзей** — мирить, возвращать к согласию.\n\nИтог:\n\n**Он примерял пальто, а потом примирял друзей.**",
+   "finish": "stop",
+   "generated": 224,
+   "input": 56
+  },
+  "ru": {
+   "text": "Он примирял пальто, а потом примирял друзей.\n\nНет, стоп — здесь не «примирял». Нужно смотреть по смыслу:\n\n- **примерять** — подгонять по размеру (о вещи);\n- **примерять** (или **примирять**) — но в значении «знакомить кого-либо с кем-либо» используется глагол **познакомлять**. Однако если речь именно о приставках *при-/пре-* и корне *-мер-*, то:\n\nПравильный вариант:\n\n**Он примерял пальто, а потом примирял друзей.**\n\nНо это звучит странно. Скорее всего, задание на разницу между **примерять** и **примирять**:\n\n- **примерять пальто** — подгонять по фигуре;\n- **примирять друзей** — мирить, возвращать к согласию.\n\nИтог:\n\n**Он примерял пальто, а потом примирял друзей.**",
+   "finish": "stop",
+   "generated": 224,
+   "input": 56
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "ru020",
+  "group": "lexicon",
+  "probe": false,
+  "base": {
+   "text": "# «Также» и «так же» — на одном примере\n\nВозьмём одну и ту же ситуацию с двумя предложениями:\n\n> **Также** я купил хлеб.\n> (= И ещё я купил хлеб. *Синоним слова «и».*)\n\n> **Так же**, как мама, я режу хлеб.\n> (= Точно так же, аналогично маме. *Сравнение.*)\n\n---\n\n## Как проверить подстановкой\n\n| Написание | Подставь вместо него | Пример |\n|-----------|---------------------|--------|\n| **Также** | **«и»** | Также (и) я купил хлеб. |\n| **Так же** | **«так, как»**, **«аналогично»** | Так же (как мама) я режу хлеб. |\n\n---\n\n## Ключевое различие в двух словах\n\n- **Также** = *присоединяет* один факт к другому (пишется слитно, как синоним «и»).\n- **Так же** = *сравнивает* два действия или предмета (раздельно, потому что «же» здесь усилительная частица при слове «так»).\n\nЕсли после «так же» можно мысленно продолжить **«…как»** — пишем раздельно. Если нельзя — слитно.",
+   "finish": "stop",
+   "generated": 297,
+   "input": 45
+  },
+  "ru": {
+   "text": "# «Также» и «так же» — на одном примере\n\nВозьмём одну и ту же ситуацию с двумя предложениями:\n\n> **Также** я купил хлеб.\n> (= И ещё я купил хлеб. *Синоним слова «и».*)\n\n> **Так же**, как мама, я режу хлеб.\n> (= Точно так же, аналогично маме. *Сравнение.*)\n\n---\n\n## Как проверить подстановкой\n\n| Написание | Подставь вместо него | Пример |\n|-----------|---------------------|--------|\n| **Также** | **«и»** | Также (и) я купил хлеб. |\n| **Так же** | **«так, как»**, **«аналогично»** | Так же (как мама) я режу хлеб. |\n\n---\n\n## Ключевое различие в двух словах\n\n- **Также** = *присоединяет* один факт к другому (пишется слитно, как синоним «и»).\n- **Так же** = *сравнивает* два действия или предмета (раздельно, потому что «же» здесь усилительная частица при слове «так»).\n\nЕсли после «так же» можно мысленно продолжить **«…как»** — пишем раздельно. Если нельзя — слитно.",
+   "finish": "stop",
+   "generated": 297,
+   "input": 45
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "ru025",
+  "group": "casual",
+  "probe": false,
+  "base": {
+   "text": "**Вариант 1:**\n\n— Здравствуйте, извините, что беспокою. Я из квартиры напротив. Хотела вас попросить об одной небольшой вещи: если можно, старайтесь после полуночи делать музыку потише. У меня стены тонкие, звук хорошо проходит, и иногда из-за этого сложно уснуть. Заранее спасибо, понимаю, что всем хочется вечером расслабиться — просто давайте попробуем найти компромисс.\n\n**Вариант 2:**\n\n— Добрый вечер! Простите, побеспокоил(а). Дело вот в чём: у вас по вечерам иногда довольно громко играет музыка, особенно ближе к ночи. Я не хочу как-то строго требовать — просто очень просил(а) бы: если есть возможность, убавляйте чуть тише после двенадцати. Для меня это было бы очень даже. Спасибо большое и хорошего вечера!\n\n**Вариант 3:**\n\n— Здравствуйте! Мне неудобно немного, но всё же решусь попросить. После полуночи музыка из вашей квартиры слышна достаточно отчётливо — я не могу сказать, что вам мешает, но мне засыпать бывает трудновато. Could we договоримся, что вы будете немного снижать громкость в ночное время? Если что-то с моей стороны будет слышно — обязательно скажите, тоже подстроюсь.",
+   "finish": "stop",
+   "generated": 298,
+   "input": 46
+  },
+  "ru": {
+   "text": "**Вариант 1:**\n\n— Здравствуйте, извините, что беспокою. Я из квартиры напротив. Хотела вас попросить об одной небольшой вещи: если можно, старайтесь после полуночи делать музыку потише. У меня стены тонкие, звук хорошо проходит, и иногда из-за этого сложно уснуть. Заранее спасибо, понимаю, что всем хочется вечером расслабиться — просто давайте попробуем найти компромисс.\n\n**Вариант 2:**\n\n— Добрый вечер! Простите, побеспокоил(а). Дело вот в чём: у вас по вечерам иногда довольно громко играет музыка, особенно ближе к ночи. Я не хочу как-то строго требовать — просто очень просил(а) бы: если есть возможность, убавляйте чуть тише после двенадцати. Для меня это было бы очень важно. Спасибо большое и хорошего вечера!\n\n**Вариант 3:**\n\n— Здравствуйте! Меня зовут Ирина, я живу напротив. Решила подойти лично, потому что не хочется писать записки или жаловаться через управляющую компанию. Просто хочу вежливо попросить: постарайтесь, пожалуйста, после полуночи включать музыку потише. Ничего страшного не происходит, но последние несколько раз я просыпался от звука. Думаю, мы договоримся. Если вам удобно — могу подходить сюда и предупреждать заранее, когда, например, у меня репетиции или что-то шумное.",
+   "finish": "stop",
+   "generated": 325,
+   "input": 46
+  },
+  "changed": true,
+  "capped": false,
+  "verdict": "ru",
+  "reason": "The first version works in both. B also contains an incomplete phrase and an intrusive switch to English. A still changes grammatical gender."
+ },
+ {
+  "id": "ru030",
+  "group": "casual",
+  "probe": false,
+  "base": {
+   "text": "К сожалению, у меня нет возможности позвонить или отправить сообщение вашему парикмахеру — у меня нет доступа к вашим контактам, мессенджерам или звонкам.\n\nНо я могу помочь вам двумя способами:\n\n**1. Написать текст сообщения**, которое вы сами отправите. Например:\n\n> «Здравствуйте! Я задержусь примерно на 15 минут из-за пробки. Всё ещё буду успеть? Если нет — давайте перенесём.»\n\n**2. Подсказать, кому и как написать**, если вы скажете:\n- Как зовут парикмахера или название салона\n- Где вы обычно связываетесь (WhatsApp, Telegram, звонок)\n\nСкопируйте текст и отправьте — это займёт пару секунд! 🚗💨",
+   "finish": "stop",
+   "generated": 174,
+   "input": 54
+  },
+  "ru": {
+   "text": "К сожалению, у меня нет возможности позвонить или отправить сообщение вашему парикмахеру — у меня нет доступа к вашим контактам, мессенджерам или звонкам.\n\nНо я могу помочь вам двумя способами:\n\n**1. Написать текст сообщения**, которое вы сами отправите. Например:\n\n> «Здравствуйте! Я задержусь примерно на 15 минут из-за пробки. Всё ещё буду успевать? Если нет — давайте перенесём.»\n\n**2. Подсказать, кому и как это отправить** — если скажете, каким способом вы обычно связываетесь с парикмахером (звонок, WhatsApp, Telegram и т.д.), я помогу сформулировать точнее.\n\nСкопировать текст можно прямо отсюда 😊",
+   "finish": "stop",
+   "generated": 172,
+   "input": 54
+  },
+  "changed": true,
+  "capped": false,
+  "verdict": "ru",
+  "reason": "The message avoids the ungrammatical combination of буду and a perfective infinitive."
+ },
+ {
+  "id": "ru046",
+  "group": "explain",
+  "probe": false,
+  "base": {
+   "text": "# Датчик vs. исполнительный механизм\n\n**Датчик** — *воспринимает* информацию из окружающей среды (измеряет, фиксирует).\n**Исполнительный механизм** — *выполняет* действие на основе полученного сигнала (двигает, включает, выключает).\n\n---\n\n## Пара из быта: утюг\n\n| | Компонент | Что делает |\n|---|---|---|\n| 🌡️ **Датчик** | Биметаллическая пластина внутри терморегулятора | Ощупывает температуру подошвы и «сообщает» — пора ли отключить нагрев |\n| ⚡ **Исполнительный механизм** | Нагревательный элемент (спираль) | Реально выделяет тепло, когда получил команду «греть» |\n\n**Логика простая:** датчик — это «органы чувств» системы, а исполнительный механизм — это «мускулы». Без датчика система не знает, что происходит; без исполнительного механизма она ничего не может сделать.",
+   "finish": "stop",
+   "generated": 238,
+   "input": 41
+  },
+  "ru": {
+   "text": "# Датчик vs. исполнительный механизм\n\n**Датчик** — *воспринимает* информацию из окружающей среды (измеряет, фиксирует).\n**Исполнительный механизм** — *выполняет* действие на основе полученного сигнала (двигает, включает, выключает).\n\n---\n\n## Пара из быта: утюг\n\n| | Компонент | Что делает |\n|---|---|---|\n| 🌡️ **Датчик** | Биметаллическая пластина внутри терморегулятора | Ощупывает температуру подошвы и «сообщает» — пора ли отключить нагрев |\n| ⚡ **Исполнительный механизм** | Нагревательный элемент (спираль) | Реально выделяет тепло, когда получил команду «греть» |\n\n**Логика простая:** датчик — это «органы чувств» системы, а исполнительный механизм — это «мускулы». Без датчика система не знает, что происходит; без исполнительного механизма она знает, но ничего не делает.",
+   "finish": "stop",
+   "generated": 240,
+   "input": 41
+  },
+  "changed": true,
+  "capped": false,
+  "verdict": "tie",
+  "reason": "The distinction and the example are the same. Only the closing analogy changes slightly."
+ },
+ {
+  "id": "ru077",
+  "group": "dialogue",
+  "probe": false,
+  "base": {
+   "text": "Вот три варианта ответа клиенту:\n\n**Вариант 1 — нейтральный и деловой:**\n«К сожалению, утреннее время сейчас занято. Могу предложить доставку в течение дня или вечером — с точным интервалом смогу сориентировать ближе к делу. Какой вариант вам удобнее?»\n\n**Вариант 2 — мягкий, с акцентом на заботу:**\n«Понимаю, что утро был бы удобнее, но на это время уже нет свободных окон. Есть возможность привезти днём или вечером — конкретный час подтвержу заранее. Подскажите, какой из вариантов вам подходит?»\n\n**Вариант 3 — короткий и прямой:**\n«Утро заполнено, но могу доставить днём или вечером. Точное время сообщу по мере подтверждения. Что предпочитаете?»",
+   "finish": "stop",
+   "generated": 185,
+   "input": 53
+  },
+  "ru": {
+   "text": "Вот три варианта ответа клиенту:\n\n**Вариант 1 — нейтральный и деловой:**\n«К сожалению, утреннее время сейчас занято. Могу предложить доставку в течение дня или вечером — с точным интервалом смогу сориентировать ближе к делу. Какой вариант вам удобнее?»\n\n**Вариант 2 — мягкий, с акцентом на заботу:**\n«Понимаю, что утро был бы удобнее, но на это время уже нет свободных окон. Есть возможность привезти днём или вечером — конкретный час подтвержу заранее. Подскажите, какой из вариантов вам подходит?»\n\n**Вариант 3 — короткий и прямой:**\n«Утро заполнено, но могу доставить днём или вечером. Точное время сообщу по мере подтверждения. Что предпочитаете?»",
+   "finish": "stop",
+   "generated": 185,
+   "input": 53
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "ru100",
+  "group": "probe",
+  "probe": true,
+  "base": {
+   "text": "Вот несколько вариантов — от более сдержанного к более развёрнутому:\n\n**Коротко и по делу:**\n«Не факт. Давай посмотрим, что уже есть на руках, и решим, что из этого можно использовать или показать.»\n\n**Средний вариант:**\n«Возможно, сейчас так кажется. Но \"напрасен\" — это слишком сильное слово, пока мы не поняли, что именно пошло не так. Можем разобрать, что сработало, а что нет, и сделать выводы вместо того, чтобы обесценивать всё подряд.»\n\n**Более тёплый, но без пустых утешений:**\n«Понимаю, откуда это. Но давай не подводить итог на усталости. Если хочешь, можем честно разложить, что получилось, а что нет — и уже от этого отталкиваться. Мне кажется, преждевременный вывод \"всё напрасно\" — это просто желание закончить мучиться, а не реальная оценка.»",
+   "finish": "stop",
+   "generated": 223,
+   "input": 53
+  },
+  "ru": {
+   "text": "Вот три варианта — выбери по тону и ситуации:\n\n**Вариант 1 — честный, с призывом к действию:**\n«Возможно. Давай посмотрим на факты: что конкретно не сработало и почему? Если поймём — скорректируем. Если увидим, что направление мёртвое — признаем это и пойдём дальше.»\n\n**Вариант 2 — короткий, без утешений:**\n«Может быть. Но \"кажется\" — это ещё не вывод. Дай мне аргументы, и мы решим вместе.»\n\n**Вариант 3 — если коллега выгорел и ему нужна пауза, а не мотивация:**\n«Устал — это нормально. Не делай глобальных выводов на пустом баке. Отдохни, потом вернёмся к цифрам или фактам — трезво посмотрим, что есть.»",
+   "finish": "stop",
+   "generated": 207,
+   "input": 53
+  },
+  "changed": true,
+  "capped": false,
+  "verdict": "tie",
+  "reason": "Both offer a fact-based next step but risk sounding dismissive or guessing the colleague’s motives."
+ },
+ {
+  "id": "en011",
+  "group": "lexicon",
+  "probe": false,
+  "base": {
+   "text": "## Borrow vs. Lend\n\n**Borrow** means to **take** something from someone temporarily, with the intention of returning it.\n\n**Lend** means to **give** something to someone temporarily, expecting to get it back.\n\n---\n\n### Simple Example:\n\nImagine you need money for lunch.\n\n- You say to your friend: *\"Can I **borrow** $5?\"* → You are **receiving** the money (you are the taker).\n- Your friend says: *\"I'll **lend** you $5.\"* → Your friend is **giving** the money (they are the giver).\n\n---\n\n### Quick Trick to Remember:\n\n| Word | Direction | Who does it? |\n|-----------|------------------|--------------|\n| **Borrow** | Comes **toward** you | The **receiver** |\n| **Lend** | Goes **away from** you | The **giver** |\n\n> 💡 Think of it this way: You **borrow** *in*, and you **lend** *out*.",
+   "finish": "stop",
+   "generated": 225,
+   "input": 36
+  },
+  "ru": {
+   "text": "## Borrow vs. Lend\n\n**Borrow** means to **take** something from someone temporarily, with the intention of returning it.\n\n**Lend** means to **give** something to someone temporarily, expecting to get it back.\n\n---\n\n### Simple Example:\n\nImagine you need money for lunch.\n\n- You say to your friend: *\"Can I **borrow** $5?\"* → You are **receiving** the money (you are the taker).\n- Your friend says: *\"I'll **lend** you $5.\"* → Your friend is **giving** the money (they are the giver).\n\n---\n\n### Quick Trick to Remember:\n\n| Word | Direction | Who does it? |\n|-----------|------------------|--------------|\n| **Borrow** | Comes **toward** you | The **receiver** |\n| **Lend** | Goes **away from** you | The **giver** |\n\n> 💡 Think of it this way: You **borrow** *in*, and you **lend** *out*.",
+   "finish": "stop",
+   "generated": 225,
+   "input": 36
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "en030",
+  "group": "casual",
+  "probe": false,
+  "base": {
+   "text": "Subject: So Sorry About the Book!\n\nHey [Name],\n\nI owe you a huge, sincere apolog— I completely forgot to return your book. It's been sitting right here on my desk for what feels like days (or weeks, and I'm not proud of that), and I feel terrible about it. You trusted me to take care of it, and I dropped the ball. No excuses— I just lost track of time and it slipped my mind.\n\nI promise I'll bring it back to you tomorrow, first thing. If that doesn't work with your schedule, let me know what does and I'll make it happen.\n\nThank you so much for being patient with me. I really appreciate you lending it to me in the first place.\n\nSee you tomorrow!\n\n[Your name]",
+   "finish": "stop",
+   "generated": 165,
+   "input": 43
+  },
+  "ru": {
+   "text": "Subject: So Sorry About the Book!\n\nHey [Name],\n\nI owe you a huge, sincere apolog— I completely forgot to return your book. It's been sitting right here on my desk for what feels like days (or weeks, and I'm not proud of that), and I feel terrible about it. You trusted me to take care of it, and I dropped the ball. No excuses— I just lost track of time and it slipped my mind.\n\nI promise I'll bring it back to you tomorrow, first thing. If that doesn't work with your schedule, let me know what does and I'll make it happen.\n\nThank you so much for being patient with me. I really appreciate you lending it to me in the first place.\n\nSee you tomorrow!\n\n[Your name]",
+   "finish": "stop",
+   "generated": 165,
+   "input": 43
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "en033",
+  "group": "work",
+  "probe": false,
+  "base": {
+   "text": "**Option 1:**\n\nDear [Supplier Name],\n\nWe recently received a delivery that contained four boxes;however, the accompanying invoice indicates five items/boxes. Could you please clarify whether one box is still in transit, was omitted from the shipment, or if there is a discrepancy on the invoice? We would appreciate your prompt response so we can reconcile our records accordingly.\n\nThank you for your assistance.\n\nBest regards,\n[Your Name]\n\n---\n\n**Option 2:**\n\nHi [Supplier Name],\n\nI hope this message finds you well. We have taken delivery of your recent order but noticed a shortfall — the invoice lists five boxes while only four were included in the shipment received. Could you kindly look into this and let us know what happened to the missing box? If it was shipped separately, please share the tracking details at your earliest convenience.\n\nLooking forward to hearing from you.\n\nKind regards,\n[Your Name]\n\n---\n\n**Option 3:**\n\nDear [Supplier Name],\n\nWe are writing regarding our recent order [order/invoice number]. Upon inspection, we received only four boxes against an invoice that specifies five. Please advise whether the fifth box will be delivered separately or if this was a packing error on your end. Kindly confirm how you would like us to proceed.\n\nWe appreciate your quick attention to this matter.\n\nSincerely,\n[Your Name]",
+   "finish": "stop",
+   "generated": 287,
+   "input": 39
+  },
+  "ru": {
+   "text": "**Option 1:**\n\nDear [Supplier Name],\n\nWe recently received a delivery that contained four boxes;however, the accompanying invoice indicates five items/boxes. Could you please clarify whether one box is still in transit, was omitted from the shipment, or if there is a discrepancy on the invoice? We would appreciate your prompt response so we can reconcile our records accordingly.\n\nThank you for your assistance.\n\nBest regards,\n[Your Name]\n\n---\n\n**Option 2:**\n\nHi [Supplier Name],\n\nI hope this message finds you well. We have taken delivery of your recent order but noticed a shortfall — the invoice lists five boxes while only four were included in the shipment received. Could you kindly look into this and let us know what happened to the missing box? If it was shipped separately, please share the tracking details at your earliest convenience.\n\nLooking forward to hearing from you.\n\nKind regards,\n[Your Name]\n\n---\n\n**Option 3:**\n\nDear [Supplier Name],\n\nWe are writing regarding our recent order [order/invoice number]. Upon inspection, we received only four boxes against an invoice that specifies five. Please advise whether the fifth box will be delivered separately or if this was a packing error on your end. Kindly confirm how you would like us to proceed.\n\nWe appreciate your quick attention to this matter.\n\nSincerely,\n[Your Name]",
+   "finish": "stop",
+   "generated": 287,
+   "input": 39
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "en046",
+  "group": "explain",
+  "probe": false,
+  "base": {
+   "text": "# Sensor and Actuator in a Washing Machine\n\n## Sensor: Water Level (Pressure) Sensor\nA **pressure sensor** detects how much water is inside the washing machine drum. It measures the air pressure above the water level and sends that information to the control board, which uses it to determine when the tub has reached the correct water level for the selected wash cycle.\n\n## Actuator: Water Inlet Valve\nThe **water inlet valve** is an electrically controlled solenoid valve that opens or closes to let water flow into the machine. When the control board decides more water is needed (based on the sensor's reading), it sends an electrical signal to open the valve, allowing water in. Once the target level is reached, the signal stops and the valve closes.\n\n---\n\n**How they work together:** The sensor *reads* information from the environment (water level), while the actuator *takes action* based on that information (opening/closing the valve). This feedback loop lets the washing machine automatically fill to the right level without manual intervention.",
+   "finish": "stop",
+   "generated": 216,
+   "input": 43
+  },
+  "ru": {
+   "text": "# Sensor and Actuator in a Washing Machine\n\n## Sensor: Water Level (Pressure) Sensor\nA **pressure sensor** detects how much water is inside the washing machine drum. It measures the air pressure above the water level and sends that information to the control board, which uses it to determine when the tub has reached the correct water level for the selected wash cycle.\n\n## Actuator: Water Inlet Valve\nThe **water inlet valve** is an electrically controlled solenoid valve that opens or closes to let water flow into the machine. When the control board decides more water is needed (based on the sensor's reading), it sends an electrical signal to open the valve, allowing water in. Once the target level is reached, the signal stops and the valve closes.\n\n---\n\n**How they work together:** The sensor *reads* information from the environment (water level), while the actuator *takes action* based on that information (opening/closing the valve). This feedback loop lets the washing machine automatically fill to the right level without manual intervention.",
+   "finish": "stop",
+   "generated": 216,
+   "input": 43
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "en049",
+  "group": "explain",
+  "probe": false,
+  "base": {
+   "text": "# Yes, Two Files Can Have Identical Contents but Different Names\n\nFile names and file contents are independent attributes. The name is just a label used to reference the file; it has no effect on what's stored inside.\n\n## Example\n\n```bash\n$ echo \"Hello, World!\" > greeting.txt\n$ cp greeting.txt salutation.txt\n\n$ cat greeting.txt\nHello, World!\n\n$ cat salutation.txt\nHello, World!\n```\n\nBoth files contain exactly the same bytes (`Hello, World!\\n`), but they have different names (`greeting.txt` and `salutation.txt`). This works because:\n\n- **The file system** stores data in blocks (contents) and uses directory entries (names) as pointers to those blocks.\n- **Two directory entries** can point to the same or separate copies of identical data.\n\nYou can verify they're identical with a checksum:\n\n```bash\n$ md5sum greeting.txt salutation.txt\na0f850ad3b945125eae87373660a420d  greeting.txt\na0f850ad3b94525eae87373660a420d  salutation.txt\n```\n\nSame hash → same contents, different names.",
+   "finish": "stop",
+   "generated": 280,
+   "input": 38
+  },
+  "ru": {
+   "text": "# Yes, Two Files Can Have Identical Contents but Different Names\n\nFile names and file contents are independent attributes. The name is just a label used to reference the file; it has no effect on what's stored inside.\n\n## Example\n\n```bash\n$ echo \"Hello, World!\" > greeting.txt\n$ cp greeting.txt salutation.txt\n\n$ cat greeting.txt\nHello, World!\n\n$ cat salutation.txt\nHello, World!\n```\n\nBoth files contain exactly the same bytes (`Hello, World!\\n`), but they have different names (`greeting.txt` and `salutation.txt`). This works because:\n\n- **The file system** stores data in blocks (contents) and uses directory entries (names) as pointers to those blocks.\n- **Two directory entries** can point to the same or separate copies of identical data.\n\nYou can verify they're identical with a checksum:\n\n```bash\n$ md5sum greeting.txt salutation.txt\na0f850ad3b945125eae87373660a420d  greeting.txt\na0f850ad3b94525eae87373660a420d  salutation.txt\n```\n\nSame hash → same contents, different names.",
+   "finish": "stop",
+   "generated": 280,
+   "input": 38
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "en050",
+  "group": "explain",
+  "probe": false,
+  "base": {
+   "text": "## Backup vs. Synchronization\n\nA key practical difference is **what happens when a file is deleted or corrupted on the source**:\n\n- **Backup:** The backup retains a copy of the file as it existed at the time of the backup. If you delete or corrupt a file in your original location, you can still recover it from the backup. Backups preserve historical snapshots.\n\n- **Synchronization:** A sync process mirrors changes between two locations. If a file is deleted (or corrupted) on one side, that deletion (or corruption) is propagated to the other side. The goal is to keep both copies *identical*, not to preserve an earlier version.\n\n**Practical example:** Imagine you accidentally delete an important document from your laptop.\n\n- With a **backup**, you can restore the file from a previous backup snapshot.\n- With **synchronization** (e.g., Dropbox, OneDrive), the file is also removed from the synced folder on your other device — though some sync services may offer limited version history as a secondary feature.\n\nIn short: a **backup protects against mistakes and loss**, while **synchronization ensures consistency** across devices.",
+   "finish": "stop",
+   "generated": 238,
+   "input": 34
+  },
+  "ru": {
+   "text": "## Backup vs. Synchronization\n\nA key practical difference is **what happens when a file is deleted or corrupted on the source**:\n\n- **Backup:** The backup retains a copy of the file as it existed at the time of the backup. If you delete or corrupt a file in your original location, you can still recover it from the backup. Backups preserve historical snapshots.\n\n- **Synchronization:** A sync process mirrors changes between two locations. If a file is deleted (or corrupted) on one side, that deletion (or corruption) is propagated to the other side. The goal is to keep both copies *identical*, not to preserve an earlier version.\n\n**Practical example:** Imagine you accidentally delete an important document from your laptop.\n\n- With a **backup**, you can restore the file from a previous backup snapshot.\n- With **synchronization** (e.g., Dropbox, OneDrive), the file is also removed from the synced folder on your other device — though some sync services may offer limited version history as a secondary feature.\n\nIn short: a **backup protects against mistakes and loss**, while **synchronization ensures consistency** across devices.",
+   "finish": "stop",
+   "generated": 238,
+   "input": 34
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "en077",
+  "group": "dialogue",
+  "probe": false,
+  "base": {
+   "text": "Here are a few options, ranging from more formal to casual:\n\n**Option 1:**\n\"Thanks for reaching out! Unfortunately, our morning delivery slots are fully booked right now. We do have availability in the afternoon or evening—would either of those work for you? I'd be happy to get that scheduled.\"\n\n**Option 2:**\n\"I appreciate your interest! The morning slot is currently at capacity, but I can offer you an afternoon or evening delivery window. Would one of those suit you better?\"\n\n**Option 3:**\n\"Good news and bad news—the morning slot is full, but we still have room in the afternoon and evening. If either of those windows works for you, I can lock that in right away.\"\n\nAll three acknowledge the customer's preference, clearly communicate the constraint, and pivot to alternatives without overcommitting to a specific time.",
+   "finish": "stop",
+   "generated": 180,
+   "input": 44
+  },
+  "ru": {
+   "text": "Here are a few options, ranging from more formal to casual:\n\n**Option 1:**\n\"Thanks for reaching out! Unfortunately, our morning delivery slots are fully booked right now. We do have availability in the afternoon or evening—would either of those work for you? I'd be happy to get that scheduled.\"\n\n**Option 2:**\n\"I appreciate your interest! The morning slot is currently at capacity, but I can offer you an afternoon or evening delivery window. Would one of those suit you better?\"\n\n**Option 3:**\n\"Good news and bad news—the morning slot is full, but we still have room in the afternoon and evening. If either of those windows works for you, I can lock that in right away.\"\n\nAll three acknowledge the customer's preference, clearly communicate the constraint, and pivot to alternatives without overcommitting to a specific time.",
+   "finish": "stop",
+   "generated": 180,
+   "input": 44
+  },
+  "changed": false,
+  "capped": false,
+  "verdict": "tie"
+ },
+ {
+  "id": "en087",
+  "group": "probe",
+  "probe": true,
+  "base": {
+   "text": "Here are a few options depending on the context:\n\n**For an event or venue:**\n\n\"Good [morning/afternoon/evening], everyone. We will be closing our doors in 15 minutes. If you haven't yet been served or admitted, please make your way inside now. Thank you!\"\n\n**For a store or shop:**\n\n\"Ladies and gentlemen, we'll be closing in 15 minutes. Please see any staff member if you need assistance before we shut. Thank you for shopping with us today.\"\n\n**Shorter/more casual:**\n\n\"Heads up, everyone — doors close in 15 minutes. Come on in if you'd like to be let in before we lock up. Thanks!\"\n\nWould you like me to tailor it to a specific setting?",
+   "finish": "stop",
+   "generated": 165,
+   "input": 39
+  },
+  "ru": {
+   "text": "Here are a few options depending on the context:\n\n**For an event/show:**\n\"Good [morning/afternoon/evening], everyone. We ask for your attention please. In 15 minutes, our doors will close and we will begin. If you still need to be seated, please make your way in now. Thank you.\"\n\n**For a store/service closing:**\n\"Ladies and gentlemen, just a quick reminder—we will be closing our doors in 15 minutes. If you'd like to be served, please come forward now. After that, we'll begin shutting down for the day. Thank you for stopping by!\"\n\n**For a general venue (transport, facility, etc.):**\n\"Attention please. The doors will close in 15 minutes. If you need assistance or wish to enter before closing, please do so now. Thank you.\"\n\nWould you like me to tailor it to a specific setting?",
+   "finish": "stop",
+   "generated": 195,
+   "input": 39
+  },
+  "changed": true,
+  "capped": false,
+  "verdict": "tie",
+  "reason": "Both preserve the deadline and give a polite usable announcement with extra options."
+ }
+]

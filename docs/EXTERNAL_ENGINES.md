@@ -143,9 +143,11 @@ For a trained example through an installed server, follow
 
 ## Scope
 
+For the trained-bank 35B experiment we used the public b13815 adapter on two RTX 2080 Ti cards. Earlier adapter checks used a source GGUF with an empty PLE placeholder. Verify that your GGUF contains its real PLE data. Shape checks cannot establish that a table is populated. With concurrent requests, identical selections can yield different token scores or text compared with serial execution.
+
 | Host | Evidence | Conditions |
 |---|---|---|
-| llama-server | Official Ubuntu x64 releases b13368 and b13815, CPU and CUDA 13.5, full Qwen4Exp 35B-A3B | One local GGUF, Q8_0 PLE table and projections, concurrent text slots, no disk cache, MTP or LoRA |
+| llama-server | b13368 and b13815 CPU/CUDA integration checks. Full Qwen4Exp 35B-A3B with populated PLE on b13815 CUDA 13.5 | One local GGUF, Q8_0 PLE table and projections, concurrent text slots, no disk cache, MTP or LoRA |
 | llama-cli | Launch and evaluation smoke test on b13815 CPU | Same version checks and model constraints |
 | Transformers serve 5.26.0 | Stock CLI and HTTP with miniature Qwen4Exp and Qwen4Moe models, CPU and CUDA, JSON and streaming | Verified serving files, PyTorch autoload, one local unquantized text checkpoint, eager generation, no continuous batching or compilation |
 | torchrun with Transformers 5.26.0 | Synthetic Qwen4Exp on two RTX 2080 Ti GPUs with NCCL and on two and four CPU ranks with Gloo, miniature Qwen4Moe on two CPU ranks | One local TP group, evenly split PLE columns, same unpadded sequence and synchronized calls across ranks, eager eval, fresh cache. Full 35B checkpoint unverified |
