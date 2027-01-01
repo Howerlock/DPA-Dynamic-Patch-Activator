@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 304" width="1140" height="304" role="img" aria-labelledby="title description">
+  <title id="title">DPA · Dynamic Patch Activator</title>
+  <desc id="description">Two requests share Qwen4. An empty bank list uses the original embedding. In the other request a matching entry adds a vector from the selected RU bank.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.35">
+      <stop stop-color="#101921"/>
+      <stop offset=".55" stop-color="#10151c"/>
+      <stop offset="1" stop-color="#14222a"/>
+    </linearGradient>
+    <linearGradient id="lines">
+      <stop stop-color="#95b7c7" stop-opacity=".38"/>
+      <stop offset=".56" stop-color="#80b5c4" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#6cdace"/>
+    </linearGradient>
+    <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.05" fill="#96bdd0" opacity=".21"/>
+    </pattern>
+    <path id="lane" d="M0 0h42C143 0 120-75 223-75h75" fill="none"/>
+    <g id="fan" stroke-width="1.4" stroke-linecap="round" stroke="url(#lines)">
+      <use href="#lane" y="-22.5"/><use href="#lane" y="-19.5"/>
+      <use href="#lane" y="-16.5"/><use href="#lane" y="-13.5"/>
+      <use href="#lane" y="-10.5"/><use href="#lane" y="-7.5"/>
+      <use href="#lane" y="-4.5"/><use href="#lane" y="-1.5"/>
+      <use href="#lane" y="1.5"/><use href="#lane" y="4.5"/>
+      <use href="#lane" y="7.5"/><use href="#lane" y="10.5"/>
+      <use href="#lane" y="13.5"/><use href="#lane" y="16.5"/>
+      <use href="#lane" y="19.5"/><use href="#lane" y="22.5"/>
+    </g>
+  </defs>
+  <rect width="1140" height="304" rx="22" fill="url(#bg)"/>
+  <path fill="url(#dots)" d="M455 9h668v286H455z"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f3f4ed">
+    <text x="53" y="60" fill="#acc2cc" font-size="18" font-weight="bold" letter-spacing="2.2">SEKAI / EVA ENGINEERING</text>
+    <g transform="translate(51 91)">
+      <path d="M0 106 35 0h18L18 106zm28 0L63 0h18L46 106zm28 0L91 0h18L74 106z" fill="#ff895b"/>
+      <path fill-rule="evenodd" d="M126 0h42q51 0 51 51v4q0 51-51 51h-42zm24 21v64h17q27 0 27-30v-4q0-30-27-30zM235 0h48q38 0 38 36t-38 36h-24v34h-24zm24 21v30h23q15 0 15-15t-15-15zM314 106 350 0h31l36 106h-26l-7-23h-38l-7 23zm38-43h26l-13-42z"/>
+    </g>
+    <text x="51" y="251" font-size="34" font-weight="600" letter-spacing="-.7">Dynamic Patch Activator</text>
+    <g transform="translate(647 152)">
+      <use href="#fan"/>
+      <use href="#fan" transform="scale(1 -1)"/>
+    </g>
+    <rect x="506" y="115" width="142" height="74" rx="14" fill="#172d36" stroke="#70959e" stroke-width="1.8"/>
+    <text x="577" y="162" font-size="31" font-weight="bold" text-anchor="middle">Qwen4</text>
+    <g font-family="Consolas, 'DejaVu Sans Mono', monospace" font-weight="bold" font-size="31">
+      <text x="965" y="87" fill="#7de5d9">[]</text>
+      <text x="965" y="237" fill="#ff9b71">["ru"]</text>
+    </g>
+    <g transform="translate(864 227)">
+      <circle r="29" fill="#131e25" stroke="#ff9462" stroke-width="3"/>
+      <path d="M-12 0h24M0-12v24" stroke="#ff9462" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

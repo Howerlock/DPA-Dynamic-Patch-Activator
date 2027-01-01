@@ -1,148 +1,162 @@
-# DPA · Dynamic Patch Activator
+![DPA · Dynamic Patch Activator · SEKAI / EVA Engineering](docs/dpa.svg)
 
-**DPA is an extension for inference engines that run Qwen4.** Clients can share one loaded model and choose a different **bank** for each API request. A bank is a file of learned vectors that DPA adds to the model’s per-layer embeddings (PLE) when the local context matches. The model weights and the original PLE table stay unchanged.
+# One Qwen4 server, a different bank per request
 
-**0.5.0 Developer Alpha · Linux x86-64 · Text only · [MPL-2.0](LICENSE)**
+**Dynamic Patch Activator (DPA)** plugs into your inference engine. Each API request can select a **bank** of learned vectors that extend Qwen4’s per-layer embeddings (PLE).
 
-[Русский](README.ru.md) · [Downloads](https://github.com/Howerlock/DPA-Dynamic-Patch-Activator/releases) · [Engine support](docs/EXTERNAL_ENGINES.md) · [Trainer](trainer/README.md) · [Test results](docs/RESULTS.md)
+One client can test an editorial style bank while another uses the base model. Start a supported build with the adapter once. Switch banks without rebuilding the engine or reloading the model. **The weights and the original PLE table stay unchanged.**
 
-For example, one client can edit a sentence with the `style` bank while another uses the base model on the same server. Start a supported engine with the DPA adapter once. Clients can then switch banks without restarting the server or reloading the model.
+[**Try the alpha**](#try-the-alpha) · [35B results](#results-on-qwen4-35b) · [Trainer](trainer/README.md) · [Русский](README.ru.md)
 
-## Select a bank per request
+[Tested builds of llama.cpp, Transformers, vLLM and SGLang](#tested-engines)
 
-If the server has a compatible `style.dpa` file, pass its name without the extension in `dpa_banks`.
+**0.5.0 Developer Alpha** · Linux x86-64 · Text only · [MPL-2.0](LICENSE)
+
+<a name="select-a-bank-per-request"></a>
+
+## What changes between requests?
+
+Send the same message to `POST /v1/chat/completions` and change one field. The names below are examples for banks you supply.
+
+| `dpa_banks` | What the server uses |
+|---|---|
+| `[]` | Base model, even if defaults are set |
+| `["style"]` | Your `style.dpa` bank |
+| `["style", "terms"]` | Two compatible banks for this request |
+
+In-flight requests keep their bank versions when a file is replaced. Your engine controls scheduling, slots, GPU placement and sampling.
+
+<a name="a-match-during-generation"></a>
+
+## When a bank activates
+
+**You choose the bank. The tokens determine when it contributes.** For each PLE head, DPA looks up the current token and the two preceding tokens. An exact match adds a learned vector to the working activation for that step. A miss contributes zero. This happens while reading the prompt and while generating the answer.
+
+In [one recorded 35B run](docs/benchmark35/README.md#three-examples-from-the-public-adapter), an English prompt spelled out *seventy* and asked for digits. The Russian bank recorded **zero matches in the prompt** and **16 head matches during generation**.
+
+| Selection | Complete answer from llama-server |
+|---|---|
+| `[]` | The shelf holds 70 books, each one **a world waiting to be explored.** |
+| `["ru"]` | The shelf holds 70 books, each one **a doorway to another world.** |
+
+The reviewer scored this pair a tie. The RU bank can activate in English because matching depends on token IDs, regardless of language.
+
+[See the token lookup](docs/CONTEXT.md) · [Read the adapter code](src/engine-adapters/external/llama_host.cpp)
+
+<a name="choose-your-starting-point"></a>
+
+## Try the alpha
+
+**No model or GPU required.** Download the [host archive](https://github.com/Howerlock/DPA-Dynamic-Patch-Activator/releases/download/v0.5.0-alpha.1/dpa-0.5.0-developer-alpha-host-api-linux-x86_64.tar.gz) and [SHA256SUMS](https://github.com/Howerlock/DPA-Dynamic-Patch-Activator/releases/download/v0.5.0-alpha.1/SHA256SUMS) into a new directory. Run this in Bash from that directory.
+
+```bash
+(
+  set -e
+  file=dpa-0.5.0-developer-alpha-host-api-linux-x86_64.tar.gz
+  grep -F "  $file" SHA256SUMS | sha256sum -c -
+  tar -xzf "$file"
+  cd dpa-0.5.0-host
+  ./install.sh --check
+  ./dpa demo
+)
+```
+
+Expect **0 → 16 → 0 active PLE heads**. This offline check uses a synthetic bank. It verifies selection, activation and return to base.
+
+- **Train a first bank.** The [RU Smoke walkthrough](docs/RU_SMOKE.md#english) trains on three examples with a miniature CPU model. Its bank works only with that test model. The host kit includes `dpa train`. A [standalone trainer](trainer/README.md) is also available for compatible Hugging Face checkpoints.
+- **Bring your own model.** You need a bank for that exact checkpoint, tokenizer and PLE layout. Converting a checkpoint to GGUF changes its identity. The 35B model and trained RU evaluation bank are outside the [release](https://github.com/Howerlock/DPA-Dynamic-Patch-Activator/releases/tag/v0.5.0-alpha.1).
+
+<a name="connect-your-server"></a>
+
+<details>
+<summary><strong>Connect your server</strong> · llama.cpp example, prerequisites and JSON request</summary>
+
+The host kit requires Bash 4.4+, Python 3.11+, glibc 2.36+, GCC 12 level libstdc++ and libcrypto.so.3.
+
+For a supported `llama-server` build, put a matching `style.dpa` in `$HOME/banks` and set `MODEL` to the path of your GGUF. From the download directory, use your normal server environment and launch options.
+
+```bash
+cd dpa-0.5.0-host
+./dpa doctor llama-server
+source ./activate llama-server --banks "$HOME/banks" --trace
+llama-server -m "$MODEL" --port 8080
+```
+
+Use your server’s model ID in place of `local`. Bank names refer to local files on the server.
 
 ```json
 {
   "model": "local",
-  "messages": [{"role": "user", "content": "Simplify the sentence ‘The entrance is temporarily closed due to ongoing renovation work.’"}],
+  "messages": [
+    {"role": "user", "content": "Simplify ‘The entrance is closed due to ongoing renovations.’"}
+  ],
   "dpa_banks": ["style"]
 }
 ```
 
-Use `[]` for the base model or `["style", "terms"]` to combine two compatible banks. If you replace a bank file while a request is running, that request keeps its original version.
+Check `X-DPA-Domain` for the selected bank set and the server trace for actual hits. Omit `dpa_banks` to use pinned defaults. Run `dpa-off` in that shell to restore normal future launches.
 
-## When a bank activates
+</details>
 
-The client selects the banks. Local context determines which vectors apply. For each PLE head, DPA looks up the current token and the two preceding tokens as it processes both the prompt and the generated response.
+<a name="tested-hosts"></a>
 
-On an exact match, DPA adds the learned vector to the PLE output for that step. With no match, the contribution is zero. A match can affect next-token probabilities even when the final text stays the same.
+## Tested engines
 
-[How DPA looks up and combines vectors](docs/CONTEXT.md)
-
-![How a single token changes the lookup](docs/context.svg)
-
-## Choose your starting point
-
-| You have | Start here |
+| Engine | What we verified |
 |---|---|
-| An installed engine and a matching bank | [Connect your server](#connect-your-server) |
-| No checkpoint or bank | [Try the Russian CPU example](docs/RU_SMOKE.md) with a tiny local model |
-| Your own prompt and answer pairs | [Train a bank](trainer/README.md) for an HF checkpoint |
-| A new inference backend | [Architecture and integration](docs/ARCHITECTURE.md) · [Build from source](docs/BUILD.md) |
+| **llama.cpp** b13368, b13815 | CPU and CUDA integration. Full 35B run on unmodified b13815 CUDA with a populated Q8_0 PLE table. |
+| **Transformers** 5.26.0 | HTTP and tensor-parallel applications on miniature checkpoints. The HTTP worker generates sequentially. |
+| **vLLM** 0.36.0 | Mixed-bank batches, prefix caching and CUDA Graphs on synthetic Qwen4Exp, one NVIDIA GPU. |
+| **SGLang** 1.0.1 | Mixed-bank batches, streaming and CUDA Graphs on synthetic Qwen4Exp, one NVIDIA GPU. |
 
-The Qwen4-35B model, the trained 1,167,360-parameter RU bank and the private NInfer adapter used in the tests are outside the release. The optional RU Smoke download is a separate CPU installation check.
+DPA needs access to the engine’s PLE computation. A remote API alone cannot provide it. Check the [exact builds and restrictions](docs/EXTERNAL_ENGINES.md) before deploying. Use trusted local banks and clients.
 
-## Connect your server
+<a name="what-changed-on-a-real-35b"></a>
 
-Download the **host** tarball and `SHA256SUMS` from the same release. The GitHub source archive is for building. The host tarball includes the adapters, their source and an optional trainer. Bring your own compatible engine and model.
+## Results on Qwen4 35B
 
-```bash
-file=dpa-0.5.0-developer-alpha-host-api-linux-x86_64.tar.gz
-grep -F "  $file" SHA256SUMS | sha256sum -c -
-tar -xzf "$file"
-cd dpa-0.5.0-host
-./install.sh --check
-./dpa demo
-```
+**Qwen4-35B-A3B Q8_0 · 2 × RTX 2080 Ti, 22 GiB each · llama-server b13815 CUDA**
 
-The local self-test reports **0 → 16 → 0** active heads. It needs no model or network. On Linux use Bash 4.4+, Python 3.11+, glibc 2.36+, GCC 12 level libstdc++ and libcrypto.so.3.
+We ran 100 Russian and 100 English prompts twice, with `[]` and `["ru"]`. On the public adapter the bank matched in **41 of 200** requests and **25 answers changed**. All 159 pairs without a match had identical text.
 
-For example, put a matching `style.dpa` in `$HOME/banks`. In your normal server environment, activate DPA in Bash and start your installed executable with your own options.
+![200 pairs in prompt order. 159 misses, 16 matches with identical text and 25 with different text.](docs/hits.svg)
 
-```bash
-./dpa doctor llama-server
-source ./activate llama-server --banks "$HOME/banks"
-llama-server -m "$MODEL" --port 8080
-```
+Each mark is one pair. The RU bank matched **0 of 80** general English prompts and **19 of 20** English number probes. In nine of those probes the first match came during generation.
 
-Set `MODEL` to your GGUF path first. Send the JSON above to the server's `/v1/chat/completions`, replacing `local` with its model ID. DPA opens no port and sets no slot count, GPU placement or sampling policy. The first connection requires starting the server with the adapter. Subsequent bank changes need no restart.
+**Did it improve Russian?** The author noticed an improvement in everyday conversation. A blinded comparison by one AI reviewer found no consistent gain. The reviewer compared differing texts. Identical answers counted as ties.
 
-- `X-DPA-Domain` identifies the selection. Use `--trace` during activation to confirm a trigger actually fired.
-- Omitting `dpa_banks` uses any pinned defaults. An empty list always requests base.
-- `dpa-off` restores normal launches in that shell. A running server keeps its current adapter.
+| 200 pairs per engine | RU preferred | Tie | Base preferred |
+|---|---:|---:|---:|
+| llama.cpp · public adapter | 3 | 189 | 8 |
+| NInfer 042 · private adapter | 7 | 191 | 2 |
 
-## Tested hosts
+**What did it cost?** With 608 input and 64 output tokens, median decode speed was **78.62 tokens/s** on bare llama.cpp, **74.20** with `[]` and **68.53** with `["ru"]`.
 
-| Host | What we exercised | Important boundary |
-|---|---|---|
-| llama.cpp b13368 and b13815 | Integration checks on CPU and CUDA. Populated 35B Q8_0 on b13815 CUDA | Specific Q8_0 PLE layout and pinned binaries |
-| Transformers 5.26.0 | HTTP serving and separate tensor-parallel applications | Miniature HF checkpoints. The serving worker serializes generation |
-| vLLM 0.36.0 | Mixed-bank batches, prefix caching and CUDA Graphs | One NVIDIA rank, synthetic Qwen4Exp |
-| SGLang 1.0.1 | Mixed-bank batches, streaming and CUDA Graphs | One NVIDIA rank, synthetic Qwen4Exp |
+<details>
+<summary>A Russian example, concurrency, GGUF preparation and the NInfer experiment</summary>
 
-A compatible OpenAI-style endpoint alone cannot apply PLE vectors. Check the [exact profiles and exclusions](docs/EXTERNAL_ENGINES.md) before deploying. Use trusted local files and clients. On these external adapters, full-size 35B HF training and serving, multimodal inputs, MTP and speculative decoding remain unverified.
+In [the Russian passive-voice task](docs/benchmark35/README.md#three-examples-from-the-public-adapter), the same bank changed an English answer to Russian on llama.cpp and a Russian answer to English on NInfer. The two runs used different host configurations.
 
-## What changed on a real 35B?
+Eight clients alternated base and RU. All 96 responses carried the expected selection ID. Only 51 matched the serial text, compared with 71 on bare llama.cpp and 63 with all selections empty. Correct routing does not guarantee identical outputs under load.
 
-We loaded **Qwen4-35B-A3B Q8_0 on two 22 GiB RTX 2080 Ti GPUs**. The public test used the adapter from the RC2 tarball and an unmodified llama-server b13815 CUDA build. A separate test used the same trained RU records in NInfer 042 through its private integration. Each host answered the same 100 Russian and 100 English prompts both with `[]` and with `["ru"]`.
+Our source GGUF contained a zero placeholder for PLE. We prepared a separate GGUF with a verified, populated table before testing. The adapter never writes to the model file.
 
-| Host · language | Bank hit | Text changed | RU preferred | Tie | Base preferred |
-|---|---:|---:|---:|---:|---:|
-| llama.cpp · RU | 22 | 16 | 3 | 92 | 5 |
-| llama.cpp · EN | 19 | 9 | 0 | 97 | 3 |
-| NInfer · RU | 24 | 12 | 4 | 94 | 2 |
-| NInfer · EN | 20 | 8 | 3 | 97 | 0 |
+In a separate [30-prompt NInfer experiment](docs/EVIDENCE.md), switching from base to RU and back reproduced the original token sequences and target score rows in all 30 cases. [Inspect the measurements](docs/measurements.json).
 
-Each row covers 100 pairs. Identical texts count as ties. NInfer hit counts include MTP verification work. The counts refer to this specific bank and prompt set.
+</details>
 
-**How to read the results.** The author noticed an improvement in everyday Russian conversations with the RU bank. We collected 200 pairs per engine. One AI reviewer compared the differing answers with bank labels hidden. On NInfer the reviewer preferred RU in 7 cases and the base model in 2. On the public llama.cpp adapter, the reviewer preferred RU in 3 cases and the base model in 8. The remaining pairs were ties. This test showed no consistent improvement in Russian.
+From the repository root, `python3 -I -B docs/benchmark35/verify.py` checks the saved hashes and recounts the results without a model. Replaying the original generations requires the test checkpoint and bank.
 
-> Как передать мысль «Я не оставил записку» с помощью пассивной конструкции? Только ответ.
+[Full report and limitations](docs/benchmark35/README.md) · [Public pairs](docs/benchmark35/public.json) · [NInfer pairs](docs/benchmark35/native.json) · [All tests](docs/RESULTS.md)
 
-The prompt asks for a passive rewrite in Russian. The same bank changed the language of the answer in opposite directions.
+<a name="participate"></a>
 
-| Host | Base | RU bank |
-|---|---|---|
-| llama.cpp | A note was not left by me. | «Записка не была мною оставлена.» |
-| NInfer | «Записка не была мною оставлена.» | No note was left by me. |
+## Get involved
 
-**Does RU affect English?** Neither host recorded a hit or changed the text in 80 general English tasks. In 20 targeted numeric probes, the public adapter recorded hits in 19 requests and 9 changed responses. In nine cases the first match came during generation. There is no language filter.
+[Share an engine result](https://github.com/Howerlock/DPA-Dynamic-Patch-Activator/issues/new?template=engine.md) with the build, backend, model format and redacted hit counts. Unsupported builds are useful too. Keep private prompts and credentials out of public reports.
 
-**Cost and concurrency.** With 608 input and 64 output tokens, median llama.cpp decode speed was 78.62 tokens/s bare, 74.20 with `[]` and 68.53 with RU. The two adapter modes used the same observed GPU memory, 18,648 + 17,402 MiB. All 96 mixed-client responses carried the expected selection ID. Only 51 reproduced the serial text. The same load test reproduced 71/96 texts on bare llama.cpp and 63/96 with only empty selections.
+[Architecture](docs/ARCHITECTURE.md) · [Build](docs/BUILD.md) · [Contribute](CONTRIBUTING.md) · [Bank requests](docs/BANKS.md) · [Security](SECURITY.md) · [Third-party notices](THIRD_PARTY.md)
 
-The test GGUF was assembled separately with a verified populated PLE table because our original source held a zero placeholder. The adapter never writes the model file. [Full results, throughput, memory, limits and replay](docs/benchmark35/README.md) · [All 200 public pairs](docs/benchmark35/public.json) · [NInfer pairs](docs/benchmark35/native.json)
-
-### A match during generation
-
-**Qwen4-35B-A3B Q8_0 · 2 × RTX 2080 Ti · MTP2.** We connected the release plugin to NInfer through a private host adapter and ran 90 requests with a trained Russian bank. Each of 30 prompts ran on base, with RU, then on base again.
-
-> Write a single English sentence starting with 'I counted' and use digits for seventy apples.
-
-| Selection | Complete response |
-|---|---|
-| Base | I counted 70 apples in the basket before placing them carefully into the crate. |
-| RU | I counted 70 apples in the basket before placing them on the wooden shelf. |
-
-The prompt spelled out the number. The model wrote `70` on its own. The first five score rows matched byte for byte. The space, 7 and 0 then matched all 16 heads. Scores first changed at prediction **6**. Text diverged at prediction **13**.
-
-> Коллега сказала, что ей надо было бы уйти пораньше. Перепиши это прямой речью, одной фразой.
-
-| Selection | Complete response |
-|---|---|
-| Base | Мне нужно уйти пораньше, — сказала коллега. |
-| RU | «Мне надо уйти пораньше». |
-
-The Russian prompts include this request to rewrite a colleague's remark in direct speech. Both outputs lost the conditional nuance of “бы”. A change in wording alone cannot establish higher quality.
-
-All 296 target score rows matched byte for byte across 14 English controls. Scores changed on six deliberately selected English number probes, and the text changed on two. Seven of ten Russian prompts activated the bank, with four changed texts. All 30 returns to base reproduced the original sequences and full target rows.
-
-[How PLE is extended](docs/CONTEXT.md) · [Experiment design](docs/EVIDENCE.md) · [All prompts, outputs and digests](docs/measurements.json)
-
-## Participate
-
-[Report a result or contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Bank distribution and custom training](docs/BANKS.md) · [Third-party notices](THIRD_PARTY.md)
-
-Commercial use is permitted. The corresponding DPA source is in `src/` and `trainer/`. Models, training data and third-party banks have their own terms.
+[MPL-2.0](LICENSE) permits commercial use. Models, datasets and third-party banks have separate terms.
 
 **SEKAI | EVA Engineering** · Copyright (c) 2026 SEKAI | EVA Engineering contributors
