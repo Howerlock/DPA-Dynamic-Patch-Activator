@@ -4,7 +4,9 @@
 
 **Dynamic Patch Activator (DPA)** plugs into your inference engine. Each API request can select a **bank** of learned vectors that extend Qwen4’s per-layer embeddings (PLE).
 
-One client can test an editorial style bank while another uses the base model. Start a supported build with the adapter once. Switch banks without rebuilding the engine or reloading the model. **The weights and the original PLE table stay unchanged.**
+Start a supported engine with the adapter once. Switch banks without rebuilding the engine or reloading the model. **The weights and the original PLE table stay unchanged.**
+
+> **DPA ≠ LoRA.** [LoRA](https://arxiv.org/abs/2106.09685) trains pairs of matrices that represent low-rank updates to layer weights. A DPA bank stores learned vectors. DPA adds them to the PLE signal only when a token and its context match a bank entry. Both methods can keep base weights frozen. A LoRA file cannot be loaded as a [DPA bank](src/core/include/dpa/core/bank.h).
 
 [**Try the alpha**](#try-the-alpha) · [35B results](#results-on-qwen4-35b) · [Trainer](trainer/README.md) · [Русский](README.ru.md)
 
@@ -14,15 +16,20 @@ One client can test an editorial style bank while another uses the base model. S
 
 <a name="select-a-bank-per-request"></a>
 
-## What changes between requests?
+<a name="what-changes-between-requests"></a>
 
-Send the same message to `POST /v1/chat/completions` and change one field. The names below are examples for banks you supply.
+## Banks for agents and projects
 
-| `dpa_banks` | What the server uses |
+Two agents can share a project terminology bank and each use a different style bank. When the editor switches projects, the application can keep the same style and swap just the terminology.
+
+| Request | `dpa_banks` field |
 |---|---|
-| `[]` | Base model, even if defaults are set |
-| `["style"]` | Your `style.dpa` bank |
-| `["style", "terms"]` | Two compatible banks for this request |
+| Editor · Atlas project | `["ru", "editor", "atlas"]` |
+| Reviewer · Atlas project | `["ru", "reviewer", "atlas"]` |
+| Editor · Orion project | `["ru", "editor", "orion"]` |
+| Base model | `[]` |
+
+In this example, your application maps the language, agent and project to compatible banks you supply. It sends their names to `POST /v1/chat/completions`. An explicit list overrides the default bank selection.
 
 In-flight requests keep their bank versions when a file is replaced. Your engine controls scheduling, slots, GPU placement and sampling.
 
@@ -136,6 +143,8 @@ Each mark is one pair. The RU bank matched **0 of 80** general English prompts a
 <summary>A Russian example, concurrency, GGUF preparation and the NInfer experiment</summary>
 
 In [the Russian passive-voice task](docs/benchmark35/README.md#three-examples-from-the-public-adapter), the same bank changed an English answer to Russian on llama.cpp and a Russian answer to English on NInfer. The two runs used different host configurations.
+
+[In the 35B load test](docs/benchmark35/README.md#switching-banks-under-load), we split one RU bank into two parts and alternated between four selections — empty, A, B and A + B. We observed 144 microbatches with multiple selections. This test did not evaluate the quality of agent-specific banks.
 
 Eight clients alternated base and RU. All 96 responses carried the expected selection ID. Only 51 matched the serial text, compared with 71 on bare llama.cpp and 63 with all selections empty. Correct routing does not guarantee identical outputs under load.
 
